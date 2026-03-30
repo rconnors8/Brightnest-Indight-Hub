@@ -1,0 +1,242 @@
+BRIGHTNEST HOME - AI CUSTOMER INSIGHT SUMMARY
+=============================================
+
+Total customer records: 500
+Total feedback records analyzed: 3051
+Support tickets loaded: 1200
+Survey responses loaded: 900
+Product reviews loaded: 1000
+
+OVERALL CROSS-CHANNEL SUMMARY
+-----------------------------
+
+Sentiment breakdown:
+  - Negative: 2121
+  - Positive: 930
+
+Top themes overall:
+  - Product Quality: 647
+  - Damaged on Arrival: 510
+  - Sizing/Dimensions Mismatch: 336
+  - Customer Support Response: 295
+  - Shipping Delay: 241
+
+Top negative complaints overall:
+  - Product Quality: 489
+  - Damaged on Arrival: 406
+  - Sizing/Dimensions Mismatch: 224
+  - Customer Support Response: 223
+  - Shipping Delay: 160
+
+PRODUCT REVIEW SUMMARY BY PRODUCT LINE
+--------------------------------------
+
+Product lines with the most negative reviews:
+  - Living Room Decor: 150
+  - Kitchen Storage: 148
+  - Bedroom Decor: 130
+  - Bathroom Essentials: 91
+  - Cleaning Tools: 87
+
+Bathroom Essentials
+~~~~~~~~~~~~~~~~~~~
+Total product reviews analyzed: 131
+  Negative reviews: 91
+  Positive reviews: 40
+  Top complaints:
+    - Product Quality: 21
+    - Damaged on Arrival: 20
+    - Sizing/Dimensions Mismatch: 12
+  Top praise:
+    - Sizing/Dimensions Mismatch: 7
+    - Product Quality: 7
+    - Shipping Delay: 6
+  Top keywords/phrases from reviews:
+    - quality bathroom
+    - bathroom essentials
+    - review bathroom
+    - brand bathroom
+    - design bathroom
+  Example negative review comments:
+    1. I wish the packaging used less plastic. I bought it through the website review channel.
+    2. The product does not feel durable enough for the price. This affected my overall experience with the brand.
+    3. The product does not feel durable enough for the price. I bought it through the marketplace review channel.
+  Example positive review comments:
+    1. I received my order with visible damage on the item. As a new customer, this stood out to me.
+    2. The dimensions were not clear enough before purchase. I hope this gets improved soon.
+    3. My bathroom essentials order arrived much later than expected. I hope this gets improved soon.
+
+Bedroom Decor
+~~~~~~~~~~~~~
+Total product reviews analyzed: 192
+  Negative reviews: 130
+  Positive reviews: 62
+  Top complaints:
+    - Product Quality: 37
+    - Damaged on Arrival: 22
+    - Sizing/Dimensions Mismatch: 17
+  Top praise:
+    - Loved Sustainability: 17
+    - Product Quality: 13
+    - Loved Design: 7
+  Top keywords/phrases from reviews:
+    - decor purchase
+    - bedroom decor
+    - review bedroom
+    - decor product
+    - quality bedroom
+  Example negative review comments:
+    1. The product did not match the size information I thought I saw online.
+    2. The product arrived incomplete. I would probably mention this in a future review.
+    3. The product does not feel durable enough for the price. As a repeat customer, this stood out to me.
+  Example positive review comments:
+    1. I like that the product feels aligned with environmentally conscious values. I hope this gets improved soon.
+    2. I bought this because I value the eco-friendly approach. This affected my overall experience with the brand.
+    3. The design feels modern and thoughtful. As a repeat customer, this stood out to me.
+
+Cleaning Tools
+~~~~~~~~~~~~~~
+Total product reviews analyzed: 115
+  Negative reviews: 87
+  Positive reviews: 28
+  Top complaints:
+    - Product Quality: 20
+    - Damaged on Arrival: 17
+    - Customer Support Response: 16
+  Top praise:
+    - Loved Sustainability: 11
+    - Loved Design: 4
+    - Product Quality: 4
+  Top keywords/phrases from reviews:
+    - quality cleaning
+    - review product
+    - tools product
+    - cleaning tools
+    - thoughtful product
+  Example negative review comments:
+    1. I contacted support but did not get a helpful answer quickly.
+    2. The product arrived incomplete. I hope this gets improved soon.
+    3. For a sustainable brand, the packaging felt excessive. I hope this gets improved soon.
+  Example positive review comments:
+    1. It was hard to find product details on the website. As a loyal customer, this stood out to me.
+    2. I like that the product feels aligned with environmentally conscious values. I would probably mention this in a future review.
+    3. The product arrived incomplete. As a at-risk customer, this stood out to me.
+
+Kitchen Storage
+~~~~~~~~~~~~~~~
+Total product reviews analyzed: 210
+  Negative reviews: 148
+  Positive reviews: 62
+  Top complaints:
+    - Product Quality: 34
+    - Damaged on Arrival: 30
+    - Sizing/Dimensions Mismatch: 18
+  Top praise:
+    - Loved Sustainability: 17
+    - Product Quality: 9
+    - Sizing/Dimensions Mismatch: 7
+  Top keywords/phrases from reviews:
+    - review packaging
+    - review product
+    - review kitchen
+    - quality kitchen
+    - brand sustainable
+  Example negative review comments:
+    1. The packaging did not match the eco-friendly promise. I bought it through the website review channel.
+    2. The storage item looked larger in the photos than in real life.
+    3. The delivery for my kitchen storage purchase took too long. I bought it through the website review channel.
+  Example positive review comments:
+    1. I contacted support but did not get a helpful answer quickly. As a new customer, this stood out to me.
+    2. I expected a better value for what I paid. As a new customer, this stood out to me.
+    3. The product fits perfectly with my home aesthetic. I would probably mention this in a future review.
+
+Living Room Decor
+~~~~~~~~~~~~~~~~~
+Total product reviews analyzed: 209
+  Negative reviews: 150
+  Positive reviews: 59
+  Top complaints:
+    - Product Quality: 39
+    - Damaged on Arrival: 29
+    - Sizing/Dimensions Mismatch: 15
+  Top praise:
+    - Loved Sustainability: 12
+    - Product Quality: 9
+    - Customer Support Response: 9
+  Top keywords/phrases from reviews:
+    - decor purchase
+    - decor bought
+    - decor product
+    - room decor
+    - home aesthetic
+  Example negative review comments:
+    1. The item seems overpriced compared with similar options.
+    2. The living room decor product looked scratched right out of the box. I would probably mention this in a future review.
+    3. I like the product, but shipping was delayed and I was not updated.
+  Example positive review comments:
+    1. I like the product, but shipping was delayed and I was not updated. As a repeat customer, this stood out to me.
+    2. The item dimensions were smaller than I expected from the listing. As a at-risk customer, this stood out to me.
+    3. I expected a better value for what I paid. As a repeat customer, this stood out to me.
+
+Sustainable Accessories
+~~~~~~~~~~~~~~~~~~~~~~~
+Total product reviews analyzed: 129
+  Negative reviews: 79
+  Positive reviews: 50
+  Top complaints:
+    - Product Quality: 13
+    - Customer Support Response: 13
+    - Loved Sustainability: 12
+  Top praise:
+    - Loved Sustainability: 12
+    - Product Quality: 11
+    - Loved Design: 5
+  Top keywords/phrases from reviews:
+    - sustainable accessories
+    - brand sustainable
+    - sustainable brand
+    - design sustainable
+    - review product
+  Example negative review comments:
+    1. My sustainable accessories item was missing parts needed for assembly.
+    2. The product delivered did not match what I purchased.
+    3. The delivery for my sustainable accessories purchase took too long. This affected my overall experience with the brand.
+  Example positive review comments:
+    1. I like that the product feels aligned with environmentally conscious values. As a repeat customer, this stood out to me.
+    2. The support team was polite, but the response time was slow. As a new customer, this stood out to me.
+    3. The design feels modern and thoughtful. This affected my overall experience with the brand.
+
+SEMANTIC SEARCH RESULTS
+-----------------------
+Query: customers complaining about product quality and damaged items
+  1. I received my order with visible damage on the item. As a at-risk customer, this stood out to me.
+  2. I received my order with visible damage on the item. This affected my overall experience with the brand.
+  3. I received my order with visible damage on the item. This affected my overall experience with the brand.
+  4. I received my order with visible damage on the item. This affected my overall experience with the brand.
+  5. I received my order with visible damage on the item. This affected my overall experience with the brand.
+
+MONTHLY NEGATIVE TRENDS (TOP 10)
+--------------------------------
+  - 2025-01 | Product Quality | 50
+  - 2025-01 | Damaged on Arrival | 38
+  - 2025-01 | Sizing/Dimensions Mismatch | 19
+  - 2025-01 | Shipping Delay | 17
+  - 2025-01 | Customer Support Response | 16
+  - 2025-01 | Packaging Waste | 13
+  - 2025-01 | Missing Parts | 10
+  - 2025-01 | Price Concern | 10
+  - 2025-01 | Wrong Item Received | 10
+  - 2025-01 | Loved Sustainability | 6
+
+NEGATIVE THEMES BY CHANNEL (TOP 10)
+-----------------------------------
+  - Chat | Product Quality | 44
+  - Chat | Damaged on Arrival | 37
+  - Chat | Customer Support Response | 27
+  - Chat | Sizing/Dimensions Mismatch | 21
+  - Chat | Shipping Delay | 14
+  - Chat | Packaging Waste | 13
+  - Chat | Missing Parts | 12
+  - Chat | Wrong Item Received | 11
+  - Chat | Price Concern | 7
+  - Chat | Website Usability | 7

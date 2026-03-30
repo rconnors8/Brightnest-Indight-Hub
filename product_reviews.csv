@@ -1,0 +1,1001 @@
+ReviewID,CustomerID,Date,Channel,ProductLine,Theme,Sentiment,StarRating,VerifiedPurchase,CommentText
+REV000001,CUST00395,2025-04-24,Website Review,Kitchen Storage,Packaging Waste,Negative,2,Yes,The packaging did not match the eco-friendly promise. I bought it through the website review channel.
+REV000002,CUST00384,2025-08-15,Website Review,Bathroom Essentials,Packaging Waste,Negative,1,Yes,I wish the packaging used less plastic. I bought it through the website review channel.
+REV000003,CUST00344,2025-03-26,Website Review,Bathroom Essentials,Product Quality,Negative,3,Yes,The product does not feel durable enough for the price. This affected my overall experience with the brand.
+REV000004,CUST00014,2025-04-22,Marketplace Review,Cleaning Tools,Website Usability,Negative,2,Yes,"It was hard to find product details on the website. As a loyal customer, this stood out to me."
+REV000005,CUST00300,2025-11-23,Website Review,Bedroom Decor,Product Quality,Negative,2,Yes,
+REV000006,CUST00380,2025-10-13,Website Review,Bedroom Decor,Sizing/Dimensions Mismatch,Negative,2,Yes,The product did not match the size information I thought I saw online.
+REV000007,CUST00167,2025-11-09,Website Review,Living Room Decor,Price Concern,Neutral,2,Yes,The item seems overpriced compared with similar options.
+REV000008,CUST00150,2025-12-20,Website Review,Cleaning Tools,Customer Support Response,Negative,2,No,I contacted support but did not get a helpful answer quickly.
+REV000009,CUST00344,2025-10-05,Marketplace Review,Bathroom Essentials,Product Quality,Negative,1,Yes,The product does not feel durable enough for the price. I bought it through the marketplace review channel.
+REV000010,CUST00231,2025-08-14,Website Review,Living Room Decor,Damaged on Arrival,Negative,2,Yes,The living room decor product looked scratched right out of the box. I would probably mention this in a future review.
+REV000011,CUST00039,2025-05-18,Website Review,Living Room Decor,Shipping Delay,Negative,2,Yes,"I like the product, but shipping was delayed and I was not updated."
+REV000012,CUST00479,2025-12-03,Website Review,Sustainable Accessories,Loved Sustainability,Positive,5,Yes,"I like that the product feels aligned with environmentally conscious values. As a repeat customer, this stood out to me."
+REV000013,CUST00099,2025-08-25,Website Review,Living Room Decor,Customer Support Response,Negative,2,Yes,It took multiple messages before my issue was addressed. I would probably mention this in a future review.
+REV000014,CUST00195,2025-03-21,Website Review,Living Room Decor,Damaged on Arrival,Negative,1,Yes,The product was broken when I opened the package. I would probably mention this in a future review.
+REV000015,CUST00465,2025-10-27,Website Review,Living Room Decor,Product Quality,Negative,1,Yes,"The design is nice, but the quality of the living room decor item feels lower than expected. I bought it through the website review channel."
+REV000016,CUST00409,2025-01-31,Marketplace Review,Bathroom Essentials,Shipping Delay,Negative,1,Yes,The delivery for my bathroom essentials purchase took too long. I would probably mention this in a future review.
+REV000017,CUST00376,2025-03-22,Marketplace Review,Bathroom Essentials,Wrong Item Received,Negative,1,Yes,The product delivered did not match what I purchased. I bought it through the marketplace review channel.
+REV000018,CUST00447,2025-10-19,Marketplace Review,Kitchen Storage,Sizing/Dimensions Mismatch,Negative,3,No,The storage item looked larger in the photos than in real life.
+REV000019,CUST00092,2025-05-30,Website Review,Bedroom Decor,Loved Sustainability,Positive,5,Yes,I like that the product feels aligned with environmentally conscious values. I hope this gets improved soon.
+REV000020,CUST00465,2025-02-24,Marketplace Review,Living Room Decor,Missing Parts,Negative,2,Yes,The product arrived incomplete. I bought it through the marketplace review channel.
+REV000021,CUST00441,2025-02-12,Website Review,Kitchen Storage,Customer Support Response,Negative,1,Yes,"I contacted support but did not get a helpful answer quickly. As a new customer, this stood out to me."
+REV000022,CUST00171,2025-02-03,Website Review,Sustainable Accessories,Customer Support Response,Negative,1,Yes,"The support team was polite, but the response time was slow. As a new customer, this stood out to me."
+REV000023,CUST00014,2025-03-22,Marketplace Review,Living Room Decor,Wrong Item Received,Negative,2,Yes,The product delivered did not match what I purchased. I bought it through the marketplace review channel.
+REV000024,CUST00455,2025-11-20,Website Review,Kitchen Storage,Price Concern,Negative,2,Yes,"I expected a better value for what I paid. As a new customer, this stood out to me."
+REV000025,CUST00463,2025-07-11,Website Review,Living Room Decor,Shipping Delay,Negative,1,Yes,"I like the product, but shipping was delayed and I was not updated. As a repeat customer, this stood out to me."
+REV000026,CUST00377,2025-06-01,Website Review,Living Room Decor,Shipping Delay,Negative,3,Yes,My package for the living room decor items came several days late. This affected my overall experience with the brand.
+REV000027,CUST00389,2025-11-17,Marketplace Review,Kitchen Storage,Loved Design,Positive,5,Yes,The product fits perfectly with my home aesthetic. I would probably mention this in a future review.
+REV000028,CUST00048,2025-05-19,Website Review,Sustainable Accessories,Loved Design,Positive,5,Yes,The design feels modern and thoughtful. This affected my overall experience with the brand.
+REV000029,CUST00417,2025-12-18,Website Review,Bathroom Essentials,Product Quality,Negative,2,Yes,"The design is nice, but the quality of the bathroom essentials item feels lower than expected. This affected my overall experience with the brand."
+REV000030,CUST00005,2025-06-15,Website Review,Cleaning Tools,Missing Parts,Negative,2,No,The product arrived incomplete. I hope this gets improved soon.
+REV000031,CUST00109,2025-01-27,Website Review,Bathroom Essentials,Damaged on Arrival,Negative,3,Yes,The product was broken when I opened the package. I bought it through the website review channel.
+REV000032,CUST00343,2025-04-17,Website Review,Kitchen Storage,Shipping Delay,Negative,3,Yes,The delivery for my kitchen storage purchase took too long. I bought it through the website review channel.
+REV000033,CUST00137,2025-11-11,Website Review,Cleaning Tools,Packaging Waste,Negative,1,Yes,"For a sustainable brand, the packaging felt excessive. I hope this gets improved soon."
+REV000034,CUST00101,2025-06-11,Marketplace Review,Bedroom Decor,Missing Parts,Negative,1,Yes,The product arrived incomplete. I would probably mention this in a future review.
+REV000035,CUST00086,2025-10-22,Marketplace Review,Bathroom Essentials,Customer Support Response,Negative,2,Yes,Customer support took too long to respond. I bought it through the marketplace review channel.
+REV000036,CUST00059,2025-07-15,Marketplace Review,Kitchen Storage,Loved Sustainability,Positive,5,Yes,The sustainability aspect made me choose BrightNest. I would probably mention this in a future review.
+REV000037,CUST00440,2025-06-29,Marketplace Review,Bedroom Decor,Product Quality,Negative,2,Yes,"The product does not feel durable enough for the price. As a repeat customer, this stood out to me."
+REV000038,CUST00494,2025-10-29,Website Review,Kitchen Storage,Missing Parts,Negative,3,Yes,The product arrived incomplete. This affected my overall experience with the brand.
+REV000039,CUST00445,2025-03-15,Website Review,Living Room Decor,Product Quality,Negative,1,Yes,I expected better material quality from this living room decor item. This affected my overall experience with the brand.
+REV000040,CUST00118,2025-07-28,Website Review,Cleaning Tools,Customer Support Response,Negative,3,Yes,Customer support took too long to respond. This affected my overall experience with the brand.
+REV000041,CUST00353,2025-09-16,Marketplace Review,Kitchen Storage,Website Usability,Neutral,4,Yes,It was hard to find product details on the website. This affected my overall experience with the brand.
+REV000042,CUST00305,2025-12-05,Website Review,Kitchen Storage,Missing Parts,Negative,3,Yes,The package did not include all components. I hope this gets improved soon.
+REV000043,CUST00216,2025-05-06,Marketplace Review,Bedroom Decor,Shipping Delay,Negative,1,Yes,The delivery for my bedroom decor purchase took too long. This affected my overall experience with the brand.
+REV000044,CUST00346,2025-07-26,Website Review,Living Room Decor,Sizing/Dimensions Mismatch,Negative,2,Yes,"The item dimensions were smaller than I expected from the listing. As a at-risk customer, this stood out to me."
+REV000045,CUST00357,2025-02-16,Website Review,Cleaning Tools,Price Concern,Neutral,4,Yes,The item seems overpriced compared with similar options. I would probably mention this in a future review.
+REV000046,CUST00397,2025-01-16,Website Review,Sustainable Accessories,Missing Parts,Negative,3,Yes,My sustainable accessories item was missing parts needed for assembly.
+REV000047,CUST00304,2025-11-01,Marketplace Review,Bedroom Decor,Price Concern,Negative,3,Yes,I expected a better value for what I paid. I bought it through the marketplace review channel.
+REV000048,CUST00217,2025-12-24,Marketplace Review,Sustainable Accessories,Product Quality,Negative,3,Yes,"The item looks good online, but in person it feels cheap. As a new customer, this stood out to me."
+REV000049,CUST00055,2025-12-07,Website Review,Living Room Decor,Price Concern,Negative,4,Yes,"I expected a better value for what I paid. As a repeat customer, this stood out to me."
+REV000050,CUST00128,2025-07-04,Website Review,Bathroom Essentials,Damaged on Arrival,Negative,2,Yes,"I received my order with visible damage on the item. As a new customer, this stood out to me."
+REV000051,CUST00491,2025-02-18,Website Review,Bedroom Decor,Loved Sustainability,Positive,5,Yes,I bought this because I value the eco-friendly approach. This affected my overall experience with the brand.
+REV000052,CUST00047,2025-03-17,Marketplace Review,Living Room Decor,Product Quality,Negative,2,Yes,"The item looks good online, but in person it feels cheap. I bought it through the marketplace review channel."
+REV000053,CUST00038,2025-02-22,Marketplace Review,Bathroom Essentials,Shipping Delay,Negative,2,Yes,The delivery for my bathroom essentials purchase took too long. I bought it through the marketplace review channel.
+REV000054,CUST00406,2025-10-28,Website Review,Kitchen Storage,Price Concern,Negative,4,Yes,"The item seems overpriced compared with similar options. As a repeat customer, this stood out to me."
+REV000055,CUST00096,2025-12-18,Website Review,Kitchen Storage,Price Concern,Neutral,2,Yes,"I expected a better value for what I paid. As a new customer, this stood out to me."
+REV000056,CUST00119,2025-04-08,Marketplace Review,Bedroom Decor,Loved Design,Positive,4,Yes,"The design feels modern and thoughtful. As a repeat customer, this stood out to me."
+REV000057,CUST00131,2025-07-20,Website Review,Kitchen Storage,Damaged on Arrival,Negative,2,Yes,The product was broken when I opened the package. I bought it through the website review channel.
+REV000058,CUST00469,2025-01-27,Website Review,Sustainable Accessories,Wrong Item Received,Negative,3,Yes,The product delivered did not match what I purchased.
+REV000059,CUST00247,2025-04-22,Marketplace Review,Living Room Decor,Loved Sustainability,Positive,5,Yes,I bought this because I value the eco-friendly approach. This affected my overall experience with the brand.
+REV000060,CUST00488,2025-09-28,Website Review,Kitchen Storage,Damaged on Arrival,Negative,3,Yes,I received my order with visible damage on the item. I hope this gets improved soon.
+REV000061,CUST00255,2025-05-23,Marketplace Review,Living Room Decor,Sizing/Dimensions Mismatch,Negative,2,Yes,The dimensions were not clear enough before purchase. This affected my overall experience with the brand.
+REV000062,CUST00032,2025-12-17,Website Review,Bathroom Essentials,Sizing/Dimensions Mismatch,Negative,2,Yes,The dimensions were not clear enough before purchase. I hope this gets improved soon.
+REV000063,CUST00219,2025-07-20,Website Review,Sustainable Accessories,Shipping Delay,Negative,2,Yes,The delivery for my sustainable accessories purchase took too long. This affected my overall experience with the brand.
+REV000064,CUST00186,2025-02-03,Marketplace Review,Bathroom Essentials,Shipping Delay,Negative,1,No,"I like the product, but shipping was delayed and I was not updated. I hope this gets improved soon."
+REV000065,CUST00241,2025-02-14,Website Review,Bedroom Decor,Missing Parts,Negative,1,Yes,The product arrived incomplete. This affected my overall experience with the brand.
+REV000066,CUST00138,2025-05-31,Website Review,Kitchen Storage,Packaging Waste,Negative,2,Yes,"For a sustainable brand, the packaging felt excessive."
+REV000067,CUST00423,2025-01-31,Website Review,Cleaning Tools,Product Quality,Negative,3,Yes,"The product does not feel durable enough for the price. As a at-risk customer, this stood out to me."
+REV000068,CUST00391,2025-09-17,Website Review,Living Room Decor,Website Usability,Negative,3,Yes,I had trouble navigating the site while shopping for living room decor. This affected my overall experience with the brand.
+REV000069,CUST00470,2025-09-30,Marketplace Review,Kitchen Storage,Product Quality,Negative,1,Yes,The product does not feel durable enough for the price. I hope this gets improved soon.
+REV000070,CUST00005,2025-07-16,Website Review,Bedroom Decor,Sizing/Dimensions Mismatch,Negative,1,Yes,"The dimensions were not clear enough before purchase. As a new customer, this stood out to me."
+REV000071,CUST00049,2025-12-08,Website Review,Bedroom Decor,Customer Support Response,Negative,3,Yes,Customer support took too long to respond. I bought it through the website review channel.
+REV000072,CUST00150,2025-07-06,Marketplace Review,Kitchen Storage,Website Usability,Negative,2,Yes,The website checkout experience was confusing.
+REV000073,CUST00370,2025-10-24,Website Review,Sustainable Accessories,Packaging Waste,Negative,2,Yes,I wish the packaging used less plastic. I bought it through the website review channel.
+REV000074,CUST00397,2025-03-30,Marketplace Review,Living Room Decor,Shipping Delay,Negative,2,Yes,The delivery for my living room decor purchase took too long.
+REV000075,CUST00202,2025-02-28,Website Review,Living Room Decor,Loved Sustainability,Positive,4,Yes,I bought this because I value the eco-friendly approach. This affected my overall experience with the brand.
+REV000076,CUST00340,2025-05-15,Website Review,Bathroom Essentials,Packaging Waste,Negative,1,Yes,I wish the packaging used less plastic. This affected my overall experience with the brand.
+REV000077,CUST00468,2025-10-20,Marketplace Review,Bedroom Decor,Website Usability,Negative,4,Yes,The website checkout experience was confusing. This affected my overall experience with the brand.
+REV000078,CUST00441,2025-11-20,Website Review,Bedroom Decor,Loved Sustainability,Positive,4,No,"I like that the product feels aligned with environmentally conscious values. As a new customer, this stood out to me."
+REV000079,CUST00273,2025-03-28,Website Review,Living Room Decor,Missing Parts,Negative,2,Yes,The product arrived incomplete.
+REV000080,CUST00109,2025-04-02,Website Review,Kitchen Storage,Customer Support Response,Negative,2,Yes,It took multiple messages before my issue was addressed. This affected my overall experience with the brand.
+REV000081,CUST00014,2025-08-06,Marketplace Review,Living Room Decor,Wrong Item Received,Negative,3,Yes,"I received the wrong item in my order. As a loyal customer, this stood out to me."
+REV000082,CUST00106,2025-04-04,Website Review,Bedroom Decor,Product Quality,Negative,1,Yes,"The design is nice, but the quality of the bedroom decor item feels lower than expected. I hope this gets improved soon."
+REV000083,CUST00129,2025-10-07,Marketplace Review,Living Room Decor,Product Quality,Negative,1,Yes,"The item looks good online, but in person it feels cheap. I hope this gets improved soon."
+REV000084,CUST00414,2025-12-25,Website Review,Sustainable Accessories,Loved Design,Positive,5,Yes,I love the look and design of this sustainable accessories item. I bought it through the website review channel.
+REV000085,CUST00037,2025-09-03,Website Review,Sustainable Accessories,Packaging Waste,Negative,2,Yes,The packaging did not match the eco-friendly promise. This affected my overall experience with the brand.
+REV000086,CUST00245,2025-06-26,Website Review,Kitchen Storage,Loved Design,Positive,5,Yes,"I am very happy with how this product looks in my space. As a repeat customer, this stood out to me."
+REV000087,CUST00167,2025-04-01,Website Review,Cleaning Tools,Packaging Waste,Negative,2,Yes,"The item was fine, but there was too much packaging waste."
+REV000088,CUST00340,2025-05-18,Website Review,Sustainable Accessories,Price Concern,Neutral,3,Yes,"The item seems overpriced compared with similar options. As a at-risk customer, this stood out to me."
+REV000089,CUST00327,2025-11-23,Website Review,Bathroom Essentials,Shipping Delay,Negative,1,Yes,My bathroom essentials order arrived much later than expected. I hope this gets improved soon.
+REV000090,CUST00051,2025-05-27,Marketplace Review,Cleaning Tools,Loved Sustainability,Positive,5,Yes,I like that the product feels aligned with environmentally conscious values. I would probably mention this in a future review.
+REV000091,CUST00220,2025-06-12,Website Review,Kitchen Storage,Product Quality,Negative,1,Yes,"The item looks good online, but in person it feels cheap. I hope this gets improved soon."
+REV000092,CUST00292,2025-11-23,Website Review,Kitchen Storage,Product Quality,Negative,1,No,"The item looks good online, but in person it feels cheap. I bought it through the website review channel."
+REV000093,CUST00114,2025-05-26,Website Review,Bedroom Decor,Shipping Delay,Negative,2,Yes,The delivery for my bedroom decor purchase took too long. I hope this gets improved soon.
+REV000094,CUST00132,2025-02-27,Website Review,Bedroom Decor,Shipping Delay,Negative,1,Yes,"I like the product, but shipping was delayed and I was not updated. As a loyal customer, this stood out to me."
+REV000095,CUST00178,2025-01-31,Marketplace Review,Living Room Decor,Product Quality,Negative,1,No,"The design is nice, but the quality of the living room decor item feels lower than expected. I would probably mention this in a future review."
+REV000096,CUST00322,2025-05-16,Marketplace Review,Kitchen Storage,Packaging Waste,Negative,3,Yes,"The item was fine, but there was too much packaging waste. I bought it through the marketplace review channel."
+REV000097,CUST00096,2025-02-09,Website Review,Living Room Decor,Customer Support Response,Negative,3,Yes,It took multiple messages before my issue was addressed. I hope this gets improved soon.
+REV000098,CUST00151,2025-10-19,Marketplace Review,Sustainable Accessories,Shipping Delay,Negative,2,Yes,My sustainable accessories order arrived much later than expected. I would probably mention this in a future review.
+REV000099,CUST00266,2025-04-09,Website Review,Kitchen Storage,Customer Support Response,Negative,3,Yes,I contacted support but did not get a helpful answer quickly. I bought it through the website review channel.
+REV000100,CUST00014,2025-07-11,Website Review,Living Room Decor,Customer Support Response,Negative,1,Yes,"The support team was polite, but the response time was slow. I bought it through the website review channel."
+REV000101,CUST00498,2025-11-17,Marketplace Review,Bedroom Decor,Website Usability,Neutral,4,Yes,I had trouble navigating the site while shopping for bedroom decor.
+REV000102,CUST00347,2025-04-14,Marketplace Review,Bedroom Decor,Product Quality,Negative,1,Yes,"The product does not feel durable enough for the price. As a new customer, this stood out to me."
+REV000103,CUST00263,2025-12-31,Marketplace Review,Living Room Decor,Wrong Item Received,Negative,1,Yes,The product delivered did not match what I purchased. This affected my overall experience with the brand.
+REV000104,CUST00054,2025-10-10,Website Review,Bedroom Decor,Loved Sustainability,Positive,5,Yes,I bought this because I value the eco-friendly approach. I bought it through the website review channel.
+REV000105,CUST00018,2025-01-16,Website Review,Living Room Decor,Product Quality,Negative,1,Yes,The product does not feel durable enough for the price.
+REV000106,CUST00113,2025-06-27,Website Review,Bedroom Decor,Customer Support Response,Negative,2,Yes,Customer support took too long to respond. I would probably mention this in a future review.
+REV000107,CUST00278,2025-05-08,Website Review,Sustainable Accessories,Product Quality,Negative,2,Yes,The product does not feel durable enough for the price. This affected my overall experience with the brand.
+REV000108,CUST00194,2025-11-12,Website Review,Bedroom Decor,Packaging Waste,Negative,1,Yes,"For a sustainable brand, the packaging felt excessive. As a repeat customer, this stood out to me."
+REV000109,CUST00189,2025-02-28,Website Review,Kitchen Storage,Customer Support Response,Negative,3,Yes,It took multiple messages before my issue was addressed. I would probably mention this in a future review.
+REV000110,CUST00481,2025-12-26,Website Review,Bedroom Decor,Damaged on Arrival,Negative,1,Yes,My bedroom decor item arrived damaged. This affected my overall experience with the brand.
+REV000111,CUST00030,2025-11-03,Website Review,Kitchen Storage,Customer Support Response,Negative,2,Yes,Customer support took too long to respond.
+REV000112,CUST00325,2025-03-14,Website Review,Living Room Decor,Website Usability,Negative,3,Yes,
+REV000113,CUST00240,2025-04-09,Website Review,Bedroom Decor,Product Quality,Negative,1,Yes,"The item looks good online, but in person it feels cheap. As a at-risk customer, this stood out to me."
+REV000114,CUST00006,2025-08-10,Website Review,Kitchen Storage,Shipping Delay,Negative,1,Yes,My kitchen storage order arrived much later than expected.
+REV000115,CUST00293,2025-10-25,Website Review,Bathroom Essentials,Sizing/Dimensions Mismatch,Negative,1,Yes,The product did not match the size information I thought I saw online. I would probably mention this in a future review.
+REV000116,CUST00257,2025-11-05,Website Review,Kitchen Storage,Product Quality,Negative,1,Yes,I expected better material quality from this kitchen storage item. I would probably mention this in a future review.
+REV000117,CUST00217,2025-02-11,Website Review,Cleaning Tools,Damaged on Arrival,Negative,3,Yes,I received my order with visible damage on the item.
+REV000118,CUST00265,2025-01-27,Marketplace Review,Sustainable Accessories,Customer Support Response,Negative,2,Yes,I contacted support but did not get a helpful answer quickly.
+REV000119,CUST00083,2025-12-26,Website Review,Sustainable Accessories,Customer Support Response,Negative,3,Yes,It took multiple messages before my issue was addressed. I bought it through the website review channel.
+REV000120,CUST00088,2025-06-19,Website Review,Bathroom Essentials,Missing Parts,Negative,1,Yes,The package did not include all components. This affected my overall experience with the brand.
+REV000121,CUST00395,2025-02-11,Website Review,Living Room Decor,Shipping Delay,Negative,2,Yes,My living room decor order arrived much later than expected. I hope this gets improved soon.
+REV000122,CUST00348,2025-03-15,Website Review,Sustainable Accessories,Customer Support Response,Negative,1,Yes,I contacted support but did not get a helpful answer quickly. I would probably mention this in a future review.
+REV000123,CUST00253,2025-04-18,Website Review,Cleaning Tools,Missing Parts,Negative,1,No,The package did not include all components. I would probably mention this in a future review.
+REV000124,CUST00476,2025-04-06,Website Review,Bedroom Decor,Loved Design,Positive,5,Yes,I am very happy with how this product looks in my space. I bought it through the website review channel.
+REV000125,CUST00343,2025-03-23,Marketplace Review,Living Room Decor,Wrong Item Received,Negative,2,Yes,I got the wrong version of the product. I hope this gets improved soon.
+REV000126,CUST00084,2025-08-13,Website Review,Cleaning Tools,Missing Parts,Negative,3,Yes,My cleaning tools item was missing parts needed for assembly. I hope this gets improved soon.
+REV000127,CUST00110,2025-11-12,Website Review,Bathroom Essentials,Shipping Delay,Negative,1,No,"I like the product, but shipping was delayed and I was not updated. As a repeat customer, this stood out to me."
+REV000128,CUST00239,2025-10-02,Marketplace Review,Kitchen Storage,Shipping Delay,Negative,1,Yes,My package for the kitchen storage items came several days late. I hope this gets improved soon.
+REV000129,CUST00291,2025-11-24,Website Review,Bathroom Essentials,Packaging Waste,Negative,1,No,"For a sustainable brand, the packaging felt excessive. As a new customer, this stood out to me."
+REV000130,CUST00084,2025-08-02,Website Review,Cleaning Tools,Product Quality,Negative,2,Yes,The product does not feel durable enough for the price.
+REV000131,CUST00040,2025-11-04,Website Review,Kitchen Storage,Shipping Delay,Negative,1,Yes,"I like the product, but shipping was delayed and I was not updated. I would probably mention this in a future review."
+REV000132,CUST00225,2025-07-29,Website Review,Bedroom Decor,Sizing/Dimensions Mismatch,Negative,3,Yes,The product did not match the size information I thought I saw online. I bought it through the website review channel.
+REV000133,CUST00185,2025-11-30,Website Review,Bedroom Decor,Missing Parts,Negative,1,No,The package did not include all components. I would probably mention this in a future review.
+REV000134,CUST00029,2025-09-29,Website Review,Bathroom Essentials,Packaging Waste,Negative,2,Yes,"The item was fine, but there was too much packaging waste. I hope this gets improved soon."
+REV000135,CUST00345,2025-02-19,Website Review,Living Room Decor,Shipping Delay,Negative,1,Yes,
+REV000136,CUST00337,2025-12-20,Marketplace Review,Sustainable Accessories,Customer Support Response,Negative,2,Yes,"The support team was polite, but the response time was slow."
+REV000137,CUST00190,2025-12-06,Marketplace Review,Kitchen Storage,Sizing/Dimensions Mismatch,Negative,3,Yes,The item dimensions were smaller than I expected from the listing. I hope this gets improved soon.
+REV000138,CUST00365,2025-08-28,Website Review,Sustainable Accessories,Wrong Item Received,Negative,2,Yes,I received the wrong item in my order. I hope this gets improved soon.
+REV000139,CUST00097,2025-08-07,Website Review,Bedroom Decor,Shipping Delay,Negative,2,No,"I like the product, but shipping was delayed and I was not updated. I hope this gets improved soon."
+REV000140,CUST00436,2025-09-24,Website Review,Kitchen Storage,Website Usability,Neutral,3,Yes,It was hard to find product details on the website. I bought it through the website review channel.
+REV000141,CUST00280,2025-11-20,Website Review,Sustainable Accessories,Shipping Delay,Negative,3,No,My sustainable accessories order arrived much later than expected. I bought it through the website review channel.
+REV000142,CUST00280,2025-05-12,Website Review,Living Room Decor,Shipping Delay,Negative,1,Yes,The delivery for my living room decor purchase took too long. I would probably mention this in a future review.
+REV000143,CUST00402,2025-06-01,Marketplace Review,Living Room Decor,Damaged on Arrival,Negative,3,Yes,The living room decor product looked scratched right out of the box. I hope this gets improved soon.
+REV000144,CUST00389,2025-10-28,Marketplace Review,Kitchen Storage,Loved Design,Positive,5,Yes,I am very happy with how this product looks in my space. I hope this gets improved soon.
+REV000145,CUST00044,2025-03-14,Website Review,Cleaning Tools,Shipping Delay,Negative,2,Yes,My cleaning tools order arrived much later than expected. I would probably mention this in a future review.
+REV000146,CUST00186,2025-01-25,Marketplace Review,Kitchen Storage,Customer Support Response,Negative,1,Yes,Customer support took too long to respond.
+REV000147,CUST00319,2025-01-12,Website Review,Living Room Decor,Product Quality,Negative,2,Yes,
+REV000148,CUST00255,2025-03-08,Marketplace Review,Bathroom Essentials,Damaged on Arrival,Negative,2,Yes,The product was broken when I opened the package. I hope this gets improved soon.
+REV000149,CUST00202,2025-08-09,Website Review,Bathroom Essentials,Customer Support Response,Negative,3,Yes,It took multiple messages before my issue was addressed. This affected my overall experience with the brand.
+REV000150,CUST00016,2025-11-22,Website Review,Bathroom Essentials,Missing Parts,Negative,1,Yes,I could not fully use the item because pieces were missing. This affected my overall experience with the brand.
+REV000151,CUST00138,2025-07-23,Marketplace Review,Kitchen Storage,Packaging Waste,Negative,1,Yes,"For a sustainable brand, the packaging felt excessive. I hope this gets improved soon."
+REV000152,CUST00130,2025-02-13,Website Review,Sustainable Accessories,Shipping Delay,Negative,1,Yes,"I like the product, but shipping was delayed and I was not updated. I hope this gets improved soon."
+REV000153,CUST00089,2025-05-08,Website Review,Bathroom Essentials,Packaging Waste,Negative,3,Yes,"For a sustainable brand, the packaging felt excessive. I would probably mention this in a future review."
+REV000154,CUST00190,2025-12-04,Website Review,Sustainable Accessories,Shipping Delay,Negative,3,Yes,The delivery for my sustainable accessories purchase took too long.
+REV000155,CUST00212,2025-09-30,Website Review,Bedroom Decor,Packaging Waste,Negative,1,Yes,I wish the packaging used less plastic.
+REV000156,CUST00321,2025-03-21,Website Review,Living Room Decor,Price Concern,Negative,3,Yes,I expected a better value for what I paid. I bought it through the website review channel.
+REV000157,CUST00045,2025-03-10,Website Review,Sustainable Accessories,Loved Design,Positive,5,Yes,I am very happy with how this product looks in my space.
+REV000158,CUST00220,2025-12-02,Website Review,Sustainable Accessories,Product Quality,Negative,1,Yes,The product does not feel durable enough for the price. I would probably mention this in a future review.
+REV000159,CUST00181,2025-08-20,Marketplace Review,Kitchen Storage,Product Quality,Negative,3,No,"I expected better material quality from this kitchen storage item. As a new customer, this stood out to me."
+REV000160,CUST00104,2025-01-01,Website Review,Kitchen Storage,Loved Sustainability,Positive,4,Yes,The sustainability aspect made me choose BrightNest. I would probably mention this in a future review.
+REV000161,CUST00116,2025-07-15,Website Review,Cleaning Tools,Price Concern,Negative,2,Yes,The item seems overpriced compared with similar options.
+REV000162,CUST00050,2025-06-16,Website Review,Bathroom Essentials,Missing Parts,Negative,3,Yes,My bathroom essentials item was missing parts needed for assembly. I hope this gets improved soon.
+REV000163,CUST00428,2025-02-22,Website Review,Kitchen Storage,Wrong Item Received,Negative,2,Yes,My order included a different item than the one shown online. This affected my overall experience with the brand.
+REV000164,CUST00392,2025-07-01,Website Review,Bathroom Essentials,Product Quality,Negative,1,Yes,The product does not feel durable enough for the price. I would probably mention this in a future review.
+REV000165,CUST00337,2025-11-25,Website Review,Sustainable Accessories,Product Quality,Negative,1,Yes,"The item looks good online, but in person it feels cheap. This affected my overall experience with the brand."
+REV000166,CUST00060,2025-01-05,Website Review,Bedroom Decor,Shipping Delay,Negative,1,Yes,My bedroom decor order arrived much later than expected. I would probably mention this in a future review.
+REV000167,CUST00443,2025-12-02,Marketplace Review,Living Room Decor,Sizing/Dimensions Mismatch,Negative,3,Yes,The dimensions were not clear enough before purchase. This affected my overall experience with the brand.
+REV000168,CUST00360,2025-04-13,Website Review,Cleaning Tools,Customer Support Response,Negative,3,Yes,It took multiple messages before my issue was addressed. I bought it through the website review channel.
+REV000169,CUST00405,2025-11-07,Marketplace Review,Bathroom Essentials,Packaging Waste,Negative,1,Yes,"I wish the packaging used less plastic. As a loyal customer, this stood out to me."
+REV000170,CUST00122,2025-02-04,Website Review,Bathroom Essentials,Product Quality,Negative,1,Yes,"I expected better material quality from this bathroom essentials item. As a repeat customer, this stood out to me."
+REV000171,CUST00093,2025-05-24,Marketplace Review,Bedroom Decor,Product Quality,Negative,2,Yes,"The product does not feel durable enough for the price. As a repeat customer, this stood out to me."
+REV000172,CUST00484,2025-04-19,Website Review,Bathroom Essentials,Customer Support Response,Negative,3,Yes,I contacted support but did not get a helpful answer quickly. I bought it through the website review channel.
+REV000173,CUST00046,2025-07-13,Marketplace Review,Bedroom Decor,Damaged on Arrival,Negative,2,Yes,My bedroom decor item arrived damaged. I bought it through the marketplace review channel.
+REV000174,CUST00268,2025-05-06,Website Review,Kitchen Storage,Product Quality,Negative,2,Yes,"The item looks good online, but in person it feels cheap. I hope this gets improved soon."
+REV000175,CUST00060,2025-10-29,Marketplace Review,Bathroom Essentials,Sizing/Dimensions Mismatch,Negative,1,Yes,The dimensions were not clear enough before purchase. This affected my overall experience with the brand.
+REV000176,CUST00483,2025-04-23,Marketplace Review,Kitchen Storage,Damaged on Arrival,Negative,2,Yes,"My kitchen storage item arrived damaged. As a repeat customer, this stood out to me."
+REV000177,CUST00141,2025-01-26,Marketplace Review,Bedroom Decor,Damaged on Arrival,Negative,2,Yes,My bedroom decor item arrived damaged. I hope this gets improved soon.
+REV000178,CUST00285,2025-07-29,Website Review,Sustainable Accessories,Sizing/Dimensions Mismatch,Negative,1,Yes,The storage item looked larger in the photos than in real life. This affected my overall experience with the brand.
+REV000179,CUST00393,2025-03-29,Marketplace Review,Living Room Decor,Damaged on Arrival,Negative,2,No,I received my order with visible damage on the item. I bought it through the marketplace review channel.
+REV000180,CUST00024,2025-03-05,Website Review,Kitchen Storage,Missing Parts,Negative,1,Yes,The package did not include all components. I bought it through the website review channel.
+REV000181,CUST00237,2025-07-23,Marketplace Review,Kitchen Storage,Shipping Delay,Negative,1,Yes,"I like the product, but shipping was delayed and I was not updated. I bought it through the marketplace review channel."
+REV000182,CUST00253,2025-01-07,Marketplace Review,Sustainable Accessories,Product Quality,Negative,2,Yes,I expected better material quality from this sustainable accessories item. I would probably mention this in a future review.
+REV000183,CUST00201,2025-01-20,Website Review,Bedroom Decor,Product Quality,Negative,3,Yes,I expected better material quality from this bedroom decor item.
+REV000184,CUST00250,2025-12-02,Website Review,Sustainable Accessories,Customer Support Response,Negative,1,Yes,Customer support took too long to respond. This affected my overall experience with the brand.
+REV000185,CUST00156,2025-08-04,Website Review,Sustainable Accessories,Packaging Waste,Negative,3,Yes,I wish the packaging used less plastic. I bought it through the website review channel.
+REV000186,CUST00303,2025-11-26,Website Review,Living Room Decor,Customer Support Response,Negative,3,Yes,I contacted support but did not get a helpful answer quickly. I bought it through the website review channel.
+REV000187,CUST00141,2025-07-01,Marketplace Review,Sustainable Accessories,Shipping Delay,Negative,1,Yes,The delivery for my sustainable accessories purchase took too long. I hope this gets improved soon.
+REV000188,CUST00279,2025-05-29,Website Review,Kitchen Storage,Product Quality,Negative,3,Yes,"The item looks good online, but in person it feels cheap. As a repeat customer, this stood out to me."
+REV000189,CUST00207,2025-04-15,Marketplace Review,Cleaning Tools,Product Quality,Negative,1,Yes,"The design is nice, but the quality of the cleaning tools item feels lower than expected. I bought it through the marketplace review channel."
+REV000190,CUST00303,2025-01-01,Marketplace Review,Cleaning Tools,Missing Parts,Negative,2,Yes,I could not fully use the item because pieces were missing. I would probably mention this in a future review.
+REV000191,CUST00129,2025-06-25,Website Review,Bedroom Decor,Loved Sustainability,Positive,5,Yes,I like that the product feels aligned with environmentally conscious values.
+REV000192,CUST00325,2025-01-11,Website Review,Bedroom Decor,Product Quality,Negative,2,Yes,"The design is nice, but the quality of the bedroom decor item feels lower than expected. I hope this gets improved soon."
+REV000193,CUST00002,2025-07-29,Marketplace Review,Bedroom Decor,Shipping Delay,Negative,2,Yes,My bedroom decor order arrived much later than expected.
+REV000194,CUST00279,2025-09-01,Marketplace Review,Kitchen Storage,Loved Sustainability,Positive,4,Yes,The sustainability aspect made me choose BrightNest. This affected my overall experience with the brand.
+REV000195,CUST00113,2025-06-13,Website Review,Kitchen Storage,Product Quality,Negative,3,Yes,"The item looks good online, but in person it feels cheap. I hope this gets improved soon."
+REV000196,CUST00307,2025-04-25,Website Review,Living Room Decor,Product Quality,Negative,2,Yes,I expected better material quality from this living room decor item.
+REV000197,CUST00249,2025-02-19,Website Review,Kitchen Storage,Website Usability,Negative,3,Yes,I had trouble navigating the site while shopping for kitchen storage. I would probably mention this in a future review.
+REV000198,CUST00288,2025-04-18,Website Review,Bedroom Decor,Packaging Waste,Negative,2,Yes,"The item was fine, but there was too much packaging waste. I bought it through the website review channel."
+REV000199,CUST00453,2025-10-08,Website Review,Kitchen Storage,Packaging Waste,Negative,2,Yes,The packaging did not match the eco-friendly promise. I hope this gets improved soon.
+REV000200,CUST00435,2025-05-01,Marketplace Review,Bathroom Essentials,Loved Sustainability,Positive,5,Yes,I appreciate the sustainable materials and mission behind the brand. I bought it through the marketplace review channel.
+REV000201,CUST00216,2025-07-09,Website Review,Bedroom Decor,Missing Parts,Negative,1,Yes,The package did not include all components.
+REV000202,CUST00391,2025-07-28,Website Review,Sustainable Accessories,Product Quality,Negative,1,Yes,"I expected better material quality from this sustainable accessories item. As a repeat customer, this stood out to me."
+REV000203,CUST00485,2025-05-19,Website Review,Sustainable Accessories,Sizing/Dimensions Mismatch,Negative,2,Yes,"The storage item looked larger in the photos than in real life. As a new customer, this stood out to me."
+REV000204,CUST00164,2025-09-09,Website Review,Bedroom Decor,Packaging Waste,Negative,1,Yes,The packaging did not match the eco-friendly promise. I would probably mention this in a future review.
+REV000205,CUST00440,2025-08-09,Website Review,Kitchen Storage,Customer Support Response,Negative,2,Yes,It took multiple messages before my issue was addressed. I hope this gets improved soon.
+REV000206,CUST00360,2025-12-29,Marketplace Review,Kitchen Storage,Shipping Delay,Negative,3,Yes,My kitchen storage order arrived much later than expected. I hope this gets improved soon.
+REV000207,CUST00280,2025-02-24,Marketplace Review,Living Room Decor,Shipping Delay,Negative,1,Yes,My package for the living room decor items came several days late. I hope this gets improved soon.
+REV000208,CUST00453,2025-11-27,Website Review,Kitchen Storage,Damaged on Arrival,Negative,3,Yes,The kitchen storage product looked scratched right out of the box. I hope this gets improved soon.
+REV000209,CUST00213,2025-10-31,Website Review,Cleaning Tools,Loved Sustainability,Positive,5,Yes,I like that the product feels aligned with environmentally conscious values. This affected my overall experience with the brand.
+REV000210,CUST00329,2025-01-19,Website Review,Bathroom Essentials,Price Concern,Neutral,3,Yes,"I like the concept, but the price feels a little high. I bought it through the website review channel."
+REV000211,CUST00095,2025-11-15,Marketplace Review,Kitchen Storage,Product Quality,Negative,3,Yes,"The design is nice, but the quality of the kitchen storage item feels lower than expected. This affected my overall experience with the brand."
+REV000212,CUST00405,2025-11-16,Marketplace Review,Sustainable Accessories,Product Quality,Negative,3,Yes,"The item looks good online, but in person it feels cheap."
+REV000213,CUST00421,2025-11-05,Marketplace Review,Bathroom Essentials,Shipping Delay,Negative,1,Yes,"I like the product, but shipping was delayed and I was not updated. I bought it through the marketplace review channel."
+REV000214,CUST00463,2025-04-19,Website Review,Living Room Decor,Shipping Delay,Negative,1,Yes,"I like the product, but shipping was delayed and I was not updated. I bought it through the website review channel."
+REV000215,CUST00315,2025-11-15,Website Review,Sustainable Accessories,Price Concern,Negative,4,Yes,I expected a better value for what I paid. I would probably mention this in a future review.
+REV000216,CUST00031,2025-04-15,Website Review,Living Room Decor,Website Usability,Negative,4,Yes,I had trouble navigating the site while shopping for living room decor. This affected my overall experience with the brand.
+REV000217,CUST00007,2025-07-29,Website Review,Cleaning Tools,Packaging Waste,Negative,3,Yes,"The item was fine, but there was too much packaging waste. I would probably mention this in a future review."
+REV000218,CUST00469,2025-11-24,Marketplace Review,Sustainable Accessories,Price Concern,Negative,4,Yes,"The product is nice, though I am not sure it is worth the price. I would probably mention this in a future review."
+REV000219,CUST00324,2025-10-20,Website Review,Kitchen Storage,Product Quality,Negative,2,Yes,"The item looks good online, but in person it feels cheap. This affected my overall experience with the brand."
+REV000220,CUST00147,2025-06-07,Marketplace Review,Sustainable Accessories,Wrong Item Received,Negative,1,Yes,My order included a different item than the one shown online. I hope this gets improved soon.
+REV000221,CUST00384,2025-11-01,Website Review,Bathroom Essentials,Customer Support Response,Negative,2,Yes,Customer support took too long to respond. I hope this gets improved soon.
+REV000222,CUST00197,2025-07-25,Website Review,Bedroom Decor,Loved Sustainability,Positive,5,Yes,"I like that the product feels aligned with environmentally conscious values. As a repeat customer, this stood out to me."
+REV000223,CUST00296,2025-02-05,Website Review,Living Room Decor,Wrong Item Received,Negative,3,Yes,I received the wrong item in my order. I would probably mention this in a future review.
+REV000224,CUST00225,2025-10-01,Marketplace Review,Kitchen Storage,Product Quality,Negative,3,Yes,I expected better material quality from this kitchen storage item. I hope this gets improved soon.
+REV000225,CUST00451,2025-02-08,Website Review,Bedroom Decor,Damaged on Arrival,Negative,2,Yes,"I received my order with visible damage on the item. As a repeat customer, this stood out to me."
+REV000226,CUST00089,2025-02-20,Website Review,Bedroom Decor,Price Concern,Negative,4,Yes,"I like the concept, but the price feels a little high. As a at-risk customer, this stood out to me."
+REV000227,CUST00291,2025-12-15,Website Review,Living Room Decor,Packaging Waste,Negative,3,Yes,I wish the packaging used less plastic. I bought it through the website review channel.
+REV000228,CUST00210,2025-06-07,Website Review,Kitchen Storage,Shipping Delay,Negative,1,Yes,"I like the product, but shipping was delayed and I was not updated. This affected my overall experience with the brand."
+REV000229,CUST00107,2025-08-29,Website Review,Bedroom Decor,Shipping Delay,Negative,2,Yes,"I like the product, but shipping was delayed and I was not updated. As a repeat customer, this stood out to me."
+REV000230,CUST00413,2025-02-26,Marketplace Review,Bathroom Essentials,Damaged on Arrival,Negative,2,Yes,The product was broken when I opened the package. This affected my overall experience with the brand.
+REV000231,CUST00260,2025-09-13,Website Review,Kitchen Storage,Price Concern,Negative,4,Yes,"I like the concept, but the price feels a little high."
+REV000232,CUST00397,2025-01-02,Website Review,Living Room Decor,Shipping Delay,Negative,2,Yes,"I like the product, but shipping was delayed and I was not updated. As a repeat customer, this stood out to me."
+REV000233,CUST00009,2025-11-20,Marketplace Review,Cleaning Tools,Product Quality,Negative,2,Yes,The product does not feel durable enough for the price. I hope this gets improved soon.
+REV000234,CUST00160,2025-09-22,Marketplace Review,Living Room Decor,Loved Sustainability,Positive,5,Yes,The sustainability aspect made me choose BrightNest. I hope this gets improved soon.
+REV000235,CUST00237,2025-06-09,Website Review,Bedroom Decor,Shipping Delay,Negative,2,Yes,My bedroom decor order arrived much later than expected. I hope this gets improved soon.
+REV000236,CUST00246,2025-11-19,Website Review,Living Room Decor,Shipping Delay,Negative,1,Yes,The delivery for my living room decor purchase took too long. I bought it through the website review channel.
+REV000237,CUST00202,2025-09-14,Website Review,Kitchen Storage,Damaged on Arrival,Negative,1,Yes,The kitchen storage product looked scratched right out of the box. I hope this gets improved soon.
+REV000238,CUST00045,2025-05-30,Website Review,Kitchen Storage,Packaging Waste,Negative,1,No,The packaging did not match the eco-friendly promise. I hope this gets improved soon.
+REV000239,CUST00426,2025-01-07,Website Review,Kitchen Storage,Packaging Waste,Negative,2,Yes,"For a sustainable brand, the packaging felt excessive. I would probably mention this in a future review."
+REV000240,CUST00219,2025-01-06,Website Review,Kitchen Storage,Missing Parts,Negative,3,Yes,My kitchen storage item was missing parts needed for assembly. I would probably mention this in a future review.
+REV000241,CUST00354,2025-11-23,Website Review,Bathroom Essentials,Shipping Delay,Negative,2,Yes,My package for the bathroom essentials items came several days late.
+REV000242,CUST00473,2025-11-28,Website Review,Cleaning Tools,Product Quality,Negative,1,Yes,"The design is nice, but the quality of the cleaning tools item feels lower than expected. I hope this gets improved soon."
+REV000243,CUST00472,2025-02-28,Marketplace Review,Bathroom Essentials,Shipping Delay,Negative,1,Yes,My bathroom essentials order arrived much later than expected. I hope this gets improved soon.
+REV000244,CUST00355,2025-10-21,Website Review,Bedroom Decor,Loved Design,Positive,5,Yes,The design feels modern and thoughtful. I bought it through the website review channel.
+REV000245,CUST00438,2025-02-14,Marketplace Review,Cleaning Tools,Product Quality,Negative,3,Yes,"The item looks good online, but in person it feels cheap."
+REV000246,CUST00301,2025-06-20,Marketplace Review,Bathroom Essentials,Product Quality,Negative,3,Yes,"The design is nice, but the quality of the bathroom essentials item feels lower than expected. I hope this gets improved soon."
+REV000247,CUST00323,2025-01-06,Website Review,Sustainable Accessories,Shipping Delay,Negative,1,Yes,My sustainable accessories order arrived much later than expected. I hope this gets improved soon.
+REV000248,CUST00031,2025-01-17,Website Review,Bathroom Essentials,Damaged on Arrival,Negative,3,Yes,My bathroom essentials item arrived damaged. I bought it through the website review channel.
+REV000249,CUST00327,2025-03-29,Website Review,Living Room Decor,Shipping Delay,Negative,2,Yes,"I like the product, but shipping was delayed and I was not updated. This affected my overall experience with the brand."
+REV000250,CUST00090,2025-05-19,Website Review,Kitchen Storage,Damaged on Arrival,Negative,3,Yes,The product was broken when I opened the package. I bought it through the website review channel.
+REV000251,CUST00478,2025-12-22,Website Review,Living Room Decor,Customer Support Response,Negative,1,Yes,Customer support took too long to respond. I hope this gets improved soon.
+REV000252,CUST00016,2025-06-25,Website Review,Living Room Decor,Product Quality,Negative,2,Yes,The product does not feel durable enough for the price. I bought it through the website review channel.
+REV000253,CUST00326,2025-04-02,Website Review,Sustainable Accessories,Packaging Waste,Negative,1,Yes,"The packaging did not match the eco-friendly promise. As a loyal customer, this stood out to me."
+REV000254,CUST00171,2025-05-28,Website Review,Cleaning Tools,Packaging Waste,Negative,1,Yes,I wish the packaging used less plastic. This affected my overall experience with the brand.
+REV000255,CUST00145,2025-02-02,Website Review,Cleaning Tools,Customer Support Response,Negative,3,Yes,Customer support took too long to respond. I bought it through the website review channel.
+REV000256,CUST00040,2025-08-12,Website Review,Bathroom Essentials,Product Quality,Negative,2,Yes,The product does not feel durable enough for the price. This affected my overall experience with the brand.
+REV000257,CUST00329,2025-10-04,Marketplace Review,Cleaning Tools,Shipping Delay,Negative,3,Yes,The delivery for my cleaning tools purchase took too long.
+REV000258,CUST00380,2025-11-11,Website Review,Cleaning Tools,Damaged on Arrival,Negative,2,Yes,The cleaning tools product looked scratched right out of the box.
+REV000259,CUST00143,2025-01-23,Website Review,Kitchen Storage,Wrong Item Received,Negative,1,Yes,I got the wrong version of the product. This affected my overall experience with the brand.
+REV000260,CUST00382,2025-06-17,Marketplace Review,Kitchen Storage,Damaged on Arrival,Negative,2,Yes,I received my order with visible damage on the item. I bought it through the marketplace review channel.
+REV000261,CUST00476,2025-01-20,Marketplace Review,Living Room Decor,Shipping Delay,Negative,2,Yes,"I like the product, but shipping was delayed and I was not updated. I hope this gets improved soon."
+REV000262,CUST00004,2025-06-18,Website Review,Bathroom Essentials,Missing Parts,Negative,3,Yes,The package did not include all components.
+REV000263,CUST00418,2025-09-20,Website Review,Living Room Decor,Product Quality,Negative,2,Yes,"The design is nice, but the quality of the living room decor item feels lower than expected. This affected my overall experience with the brand."
+REV000264,CUST00363,2025-02-14,Marketplace Review,Living Room Decor,Missing Parts,Negative,2,Yes,The package did not include all components. I hope this gets improved soon.
+REV000265,CUST00408,2025-04-30,Website Review,Sustainable Accessories,Shipping Delay,Negative,2,Yes,"I like the product, but shipping was delayed and I was not updated. I would probably mention this in a future review."
+REV000266,CUST00439,2025-03-10,Marketplace Review,Kitchen Storage,Shipping Delay,Negative,1,Yes,"I like the product, but shipping was delayed and I was not updated. As a repeat customer, this stood out to me."
+REV000267,CUST00061,2025-04-13,Marketplace Review,Kitchen Storage,Product Quality,Negative,3,Yes,The product does not feel durable enough for the price. I hope this gets improved soon.
+REV000268,CUST00228,2025-10-28,Website Review,Cleaning Tools,Missing Parts,Negative,3,No,"The product arrived incomplete. As a at-risk customer, this stood out to me."
+REV000269,CUST00109,2025-10-11,Website Review,Living Room Decor,Sizing/Dimensions Mismatch,Negative,2,Yes,The storage item looked larger in the photos than in real life. This affected my overall experience with the brand.
+REV000270,CUST00492,2025-01-19,Website Review,Kitchen Storage,Missing Parts,Negative,2,Yes,My kitchen storage item was missing parts needed for assembly. I bought it through the website review channel.
+REV000271,CUST00351,2025-10-30,Website Review,Living Room Decor,Missing Parts,Negative,1,Yes,"The product arrived incomplete. As a loyal customer, this stood out to me."
+REV000272,CUST00142,2025-11-07,Marketplace Review,Bedroom Decor,Packaging Waste,Negative,1,Yes,I wish the packaging used less plastic. I hope this gets improved soon.
+REV000273,CUST00070,2025-03-27,Marketplace Review,Kitchen Storage,Price Concern,Neutral,3,Yes,"The product is nice, though I am not sure it is worth the price. I would probably mention this in a future review."
+REV000274,CUST00097,2025-01-19,Website Review,Living Room Decor,Website Usability,Neutral,3,Yes,"The product dimensions were not easy to locate on the product page. As a new customer, this stood out to me."
+REV000275,CUST00212,2025-02-10,Marketplace Review,Cleaning Tools,Product Quality,Negative,2,Yes,"The product does not feel durable enough for the price. As a repeat customer, this stood out to me."
+REV000276,CUST00093,2025-06-23,Website Review,Living Room Decor,Damaged on Arrival,Negative,2,Yes,"My living room decor item arrived damaged. As a repeat customer, this stood out to me."
+REV000277,CUST00095,2025-09-26,Website Review,Bathroom Essentials,Customer Support Response,Negative,1,Yes,Customer support took too long to respond. This affected my overall experience with the brand.
+REV000278,CUST00370,2025-09-05,Marketplace Review,Living Room Decor,Customer Support Response,Negative,1,Yes,"The support team was polite, but the response time was slow. As a repeat customer, this stood out to me."
+REV000279,CUST00144,2025-07-18,Website Review,Bathroom Essentials,Shipping Delay,Negative,1,Yes,"The delivery for my bathroom essentials purchase took too long. As a repeat customer, this stood out to me."
+REV000280,CUST00469,2025-07-13,Website Review,Living Room Decor,Product Quality,Negative,2,Yes,"The design is nice, but the quality of the living room decor item feels lower than expected."
+REV000281,CUST00115,2025-03-16,Website Review,Living Room Decor,Product Quality,Negative,3,Yes,"The design is nice, but the quality of the living room decor item feels lower than expected. I hope this gets improved soon."
+REV000282,CUST00347,2025-04-16,Website Review,Bathroom Essentials,Website Usability,Negative,3,Yes,It was hard to find product details on the website.
+REV000283,CUST00081,2025-12-27,Marketplace Review,Kitchen Storage,Product Quality,Negative,1,Yes,I expected better material quality from this kitchen storage item.
+REV000284,CUST00158,2025-04-19,Marketplace Review,Living Room Decor,Missing Parts,Negative,2,Yes,The package did not include all components. I bought it through the marketplace review channel.
+REV000285,CUST00488,2025-04-17,Website Review,Cleaning Tools,Missing Parts,Negative,1,Yes,I could not fully use the item because pieces were missing. I bought it through the website review channel.
+REV000286,CUST00321,2025-04-05,Website Review,Bathroom Essentials,Loved Design,Positive,5,Yes,The design feels modern and thoughtful. I hope this gets improved soon.
+REV000287,CUST00412,2025-09-17,Marketplace Review,Living Room Decor,Loved Sustainability,Positive,4,Yes,I bought this because I value the eco-friendly approach. I bought it through the marketplace review channel.
+REV000288,CUST00498,2025-01-25,Website Review,Bedroom Decor,Packaging Waste,Negative,3,No,"The item was fine, but there was too much packaging waste. I bought it through the website review channel."
+REV000289,CUST00437,2025-02-03,Website Review,Living Room Decor,Product Quality,Negative,3,Yes,I expected better material quality from this living room decor item. I hope this gets improved soon.
+REV000290,CUST00075,2025-05-15,Marketplace Review,Kitchen Storage,Customer Support Response,Negative,2,Yes,It took multiple messages before my issue was addressed. I would probably mention this in a future review.
+REV000291,CUST00212,2025-12-22,Website Review,Bedroom Decor,Product Quality,Negative,2,Yes,"I expected better material quality from this bedroom decor item. As a repeat customer, this stood out to me."
+REV000292,CUST00237,2025-01-22,Website Review,Bedroom Decor,Price Concern,Negative,2,Yes,"The product is nice, though I am not sure it is worth the price."
+REV000293,CUST00110,2025-10-13,Website Review,Living Room Decor,Shipping Delay,Negative,2,Yes,"I like the product, but shipping was delayed and I was not updated. This affected my overall experience with the brand."
+REV000294,CUST00361,2025-10-14,Website Review,Cleaning Tools,Website Usability,Neutral,4,Yes,The product dimensions were not easy to locate on the product page.
+REV000295,CUST00101,2025-04-29,Website Review,Bathroom Essentials,Loved Design,Positive,5,Yes,The product fits perfectly with my home aesthetic. I hope this gets improved soon.
+REV000296,CUST00459,2025-05-10,Website Review,Kitchen Storage,Shipping Delay,Negative,1,Yes,The delivery for my kitchen storage purchase took too long.
+REV000297,CUST00100,2025-02-21,Marketplace Review,Bathroom Essentials,Loved Design,Positive,4,Yes,The product fits perfectly with my home aesthetic. I hope this gets improved soon.
+REV000298,CUST00354,2025-10-19,Website Review,Living Room Decor,Loved Sustainability,Positive,4,Yes,"The sustainability aspect made me choose BrightNest. As a new customer, this stood out to me."
+REV000299,CUST00234,2025-07-17,Website Review,Kitchen Storage,Shipping Delay,Negative,3,Yes,The delivery for my kitchen storage purchase took too long. This affected my overall experience with the brand.
+REV000300,CUST00489,2025-10-21,Website Review,Cleaning Tools,Shipping Delay,Negative,3,Yes,My package for the cleaning tools items came several days late. I hope this gets improved soon.
+REV000301,CUST00225,2025-04-24,Website Review,Sustainable Accessories,Customer Support Response,Negative,2,Yes,Customer support took too long to respond.
+REV000302,CUST00315,2025-08-13,Website Review,Cleaning Tools,Customer Support Response,Negative,2,Yes,I contacted support but did not get a helpful answer quickly. I hope this gets improved soon.
+REV000303,CUST00344,2025-06-04,Marketplace Review,Cleaning Tools,Sizing/Dimensions Mismatch,Negative,2,Yes,The storage item looked larger in the photos than in real life.
+REV000304,CUST00095,2025-08-07,Marketplace Review,Living Room Decor,Shipping Delay,Negative,3,Yes,"I like the product, but shipping was delayed and I was not updated. I bought it through the marketplace review channel."
+REV000305,CUST00066,2025-08-07,Website Review,Bedroom Decor,Shipping Delay,Negative,2,Yes,The delivery for my bedroom decor purchase took too long.
+REV000306,CUST00125,2025-01-02,Website Review,Bathroom Essentials,Website Usability,Negative,2,Yes,The website checkout experience was confusing. I bought it through the website review channel.
+REV000307,CUST00395,2025-06-01,Website Review,Kitchen Storage,Shipping Delay,Negative,2,No,My kitchen storage order arrived much later than expected. This affected my overall experience with the brand.
+REV000308,CUST00182,2025-04-10,Website Review,Kitchen Storage,Damaged on Arrival,Negative,1,Yes,The kitchen storage product looked scratched right out of the box.
+REV000309,CUST00448,2025-04-26,Marketplace Review,Living Room Decor,Packaging Waste,Negative,2,Yes,"For a sustainable brand, the packaging felt excessive."
+REV000310,CUST00145,2025-03-09,Website Review,Living Room Decor,Customer Support Response,Negative,1,Yes,I contacted support but did not get a helpful answer quickly.
+REV000311,CUST00173,2025-09-23,Website Review,Sustainable Accessories,Loved Design,Positive,5,Yes,"I love the look and design of this sustainable accessories item. As a at-risk customer, this stood out to me."
+REV000312,CUST00050,2025-03-02,Marketplace Review,Living Room Decor,Loved Sustainability,Positive,5,Yes,"I like that the product feels aligned with environmentally conscious values. As a repeat customer, this stood out to me."
+REV000313,CUST00298,2025-05-23,Website Review,Cleaning Tools,Shipping Delay,Negative,2,No,My package for the cleaning tools items came several days late. I bought it through the website review channel.
+REV000314,CUST00237,2025-07-31,Website Review,Bedroom Decor,Loved Sustainability,Positive,5,Yes,I like that the product feels aligned with environmentally conscious values. I bought it through the website review channel.
+REV000315,CUST00088,2025-10-26,Website Review,Bedroom Decor,Shipping Delay,Negative,1,Yes,My bedroom decor order arrived much later than expected. I would probably mention this in a future review.
+REV000316,CUST00484,2025-03-18,Marketplace Review,Kitchen Storage,Loved Sustainability,Positive,5,Yes,"I bought this because I value the eco-friendly approach. As a repeat customer, this stood out to me."
+REV000317,CUST00215,2025-02-15,Website Review,Kitchen Storage,Customer Support Response,Negative,1,Yes,Customer support took too long to respond. I would probably mention this in a future review.
+REV000318,CUST00342,2025-01-22,Website Review,Bedroom Decor,Missing Parts,Negative,2,Yes,My bedroom decor item was missing parts needed for assembly. I would probably mention this in a future review.
+REV000319,CUST00028,2025-12-20,Website Review,Kitchen Storage,Wrong Item Received,Negative,2,No,I received the wrong item in my order. I bought it through the website review channel.
+REV000320,CUST00061,2025-08-05,Website Review,Sustainable Accessories,Damaged on Arrival,Negative,3,Yes,The product was broken when I opened the package. I hope this gets improved soon.
+REV000321,CUST00193,2025-10-05,Marketplace Review,Living Room Decor,Missing Parts,Negative,2,Yes,The package did not include all components. I hope this gets improved soon.
+REV000322,CUST00238,2025-11-03,Website Review,Sustainable Accessories,Packaging Waste,Negative,2,Yes,"For a sustainable brand, the packaging felt excessive. I hope this gets improved soon."
+REV000323,CUST00458,2025-08-13,Website Review,Kitchen Storage,Packaging Waste,Negative,2,Yes,The packaging did not match the eco-friendly promise. I hope this gets improved soon.
+REV000324,CUST00300,2025-11-02,Website Review,Cleaning Tools,Customer Support Response,Negative,3,Yes,"The support team was polite, but the response time was slow. As a loyal customer, this stood out to me."
+REV000325,CUST00238,2025-09-03,Website Review,Bedroom Decor,Loved Design,Positive,5,Yes,The design feels modern and thoughtful.
+REV000326,CUST00292,2025-04-17,Website Review,Bedroom Decor,Loved Sustainability,Positive,4,Yes,I appreciate the sustainable materials and mission behind the brand. I hope this gets improved soon.
+REV000327,CUST00278,2025-01-20,Website Review,Bedroom Decor,Shipping Delay,Negative,3,Yes,"My bedroom decor order arrived much later than expected. As a loyal customer, this stood out to me."
+REV000328,CUST00104,2025-11-15,Marketplace Review,Bathroom Essentials,Damaged on Arrival,Negative,2,No,"The product was broken when I opened the package. As a loyal customer, this stood out to me."
+REV000329,CUST00492,2025-03-25,Marketplace Review,Cleaning Tools,Shipping Delay,Negative,2,Yes,"I like the product, but shipping was delayed and I was not updated."
+REV000330,CUST00342,2025-05-16,Marketplace Review,Bedroom Decor,Website Usability,Negative,3,Yes,The product dimensions were not easy to locate on the product page. I bought it through the marketplace review channel.
+REV000331,CUST00124,2025-09-17,Website Review,Cleaning Tools,Shipping Delay,Negative,2,Yes,My package for the cleaning tools items came several days late.
+REV000332,CUST00239,2025-10-30,Marketplace Review,Cleaning Tools,Website Usability,Neutral,4,Yes,It was hard to find product details on the website. This affected my overall experience with the brand.
+REV000333,CUST00334,2025-09-05,Website Review,Cleaning Tools,Shipping Delay,Negative,3,Yes,The delivery for my cleaning tools purchase took too long. This affected my overall experience with the brand.
+REV000334,CUST00196,2025-04-19,Website Review,Kitchen Storage,Price Concern,Negative,3,Yes,The item seems overpriced compared with similar options. I would probably mention this in a future review.
+REV000335,CUST00366,2025-06-01,Website Review,Bathroom Essentials,Product Quality,Negative,1,No,"The item looks good online, but in person it feels cheap. I hope this gets improved soon."
+REV000336,CUST00206,2025-08-24,Website Review,Sustainable Accessories,Shipping Delay,Negative,2,Yes,"My sustainable accessories order arrived much later than expected. As a at-risk customer, this stood out to me."
+REV000337,CUST00190,2025-02-27,Marketplace Review,Bedroom Decor,Customer Support Response,Negative,2,Yes,Customer support took too long to respond. This affected my overall experience with the brand.
+REV000338,CUST00426,2025-10-27,Website Review,Sustainable Accessories,Customer Support Response,Negative,3,Yes,"The support team was polite, but the response time was slow. This affected my overall experience with the brand."
+REV000339,CUST00389,2025-06-22,Marketplace Review,Sustainable Accessories,Shipping Delay,Negative,2,Yes,"My sustainable accessories order arrived much later than expected. As a new customer, this stood out to me."
+REV000340,CUST00494,2025-08-30,Website Review,Living Room Decor,Customer Support Response,Negative,1,Yes,"It took multiple messages before my issue was addressed. As a repeat customer, this stood out to me."
+REV000341,CUST00438,2025-09-28,Marketplace Review,Bedroom Decor,Shipping Delay,Negative,1,Yes,"I like the product, but shipping was delayed and I was not updated."
+REV000342,CUST00390,2025-10-19,Website Review,Kitchen Storage,Wrong Item Received,Negative,1,Yes,My order included a different item than the one shown online.
+REV000343,CUST00007,2025-07-21,Website Review,Kitchen Storage,Sizing/Dimensions Mismatch,Negative,2,Yes,"The dimensions were not clear enough before purchase. As a repeat customer, this stood out to me."
+REV000344,CUST00114,2025-05-06,Marketplace Review,Living Room Decor,Shipping Delay,Negative,3,Yes,My package for the living room decor items came several days late. This affected my overall experience with the brand.
+REV000345,CUST00205,2025-12-29,Marketplace Review,Kitchen Storage,Damaged on Arrival,Negative,2,Yes,The kitchen storage product looked scratched right out of the box. This affected my overall experience with the brand.
+REV000346,CUST00300,2025-12-05,Website Review,Living Room Decor,Loved Design,Positive,4,Yes,I am very happy with how this product looks in my space.
+REV000347,CUST00075,2025-08-02,Website Review,Bathroom Essentials,Shipping Delay,Negative,3,Yes,My package for the bathroom essentials items came several days late. This affected my overall experience with the brand.
+REV000348,CUST00333,2025-12-26,Marketplace Review,Bedroom Decor,Product Quality,Negative,2,Yes,The product does not feel durable enough for the price. I hope this gets improved soon.
+REV000349,CUST00470,2025-08-16,Website Review,Kitchen Storage,Damaged on Arrival,Negative,3,No,The product was broken when I opened the package. I hope this gets improved soon.
+REV000350,CUST00068,2025-11-23,Marketplace Review,Bathroom Essentials,Damaged on Arrival,Negative,2,Yes,My bathroom essentials item arrived damaged. I bought it through the marketplace review channel.
+REV000351,CUST00427,2025-01-19,Website Review,Living Room Decor,Product Quality,Negative,2,No,"The item looks good online, but in person it feels cheap. I bought it through the website review channel."
+REV000352,CUST00059,2025-06-10,Website Review,Kitchen Storage,Loved Sustainability,Positive,5,Yes,The sustainability aspect made me choose BrightNest. I hope this gets improved soon.
+REV000353,CUST00143,2025-11-14,Website Review,Living Room Decor,Missing Parts,Negative,2,Yes,The package did not include all components. This affected my overall experience with the brand.
+REV000354,CUST00059,2025-01-15,Website Review,Kitchen Storage,Website Usability,Negative,3,Yes,It was hard to find product details on the website. I would probably mention this in a future review.
+REV000355,CUST00392,2025-02-20,Website Review,Cleaning Tools,Website Usability,Neutral,2,Yes,The product dimensions were not easy to locate on the product page. I bought it through the website review channel.
+REV000356,CUST00135,2025-05-20,Marketplace Review,Living Room Decor,Wrong Item Received,Negative,2,Yes,I received the wrong item in my order. I would probably mention this in a future review.
+REV000357,CUST00107,2025-06-20,Website Review,Sustainable Accessories,Loved Sustainability,Positive,5,Yes,"I bought this because I value the eco-friendly approach. As a repeat customer, this stood out to me."
+REV000358,CUST00271,2025-04-12,Website Review,Bedroom Decor,Packaging Waste,Negative,2,Yes,"The item was fine, but there was too much packaging waste. I hope this gets improved soon."
+REV000359,CUST00293,2025-01-31,Website Review,Sustainable Accessories,Wrong Item Received,Negative,2,Yes,I got the wrong version of the product. I hope this gets improved soon.
+REV000360,CUST00175,2025-09-19,Website Review,Cleaning Tools,Loved Design,Positive,5,No,
+REV000361,CUST00478,2025-10-12,Website Review,Cleaning Tools,Missing Parts,Negative,1,Yes,The product arrived incomplete. I would probably mention this in a future review.
+REV000362,CUST00018,2025-07-24,Website Review,Sustainable Accessories,Customer Support Response,Negative,3,Yes,"The support team was polite, but the response time was slow. This affected my overall experience with the brand."
+REV000363,CUST00083,2025-05-12,Marketplace Review,Living Room Decor,Customer Support Response,Negative,2,No,"The support team was polite, but the response time was slow. I bought it through the marketplace review channel."
+REV000364,CUST00125,2025-05-31,Website Review,Bedroom Decor,Shipping Delay,Negative,3,Yes,"I like the product, but shipping was delayed and I was not updated. This affected my overall experience with the brand."
+REV000365,CUST00344,2025-02-27,Website Review,Cleaning Tools,Loved Design,Positive,5,Yes,The design feels modern and thoughtful. This affected my overall experience with the brand.
+REV000366,CUST00477,2025-01-23,Website Review,Living Room Decor,Shipping Delay,Negative,1,Yes,My living room decor order arrived much later than expected. I would probably mention this in a future review.
+REV000367,CUST00399,2025-01-09,Website Review,Kitchen Storage,Website Usability,Neutral,3,Yes,It was hard to find product details on the website. This affected my overall experience with the brand.
+REV000368,CUST00081,2025-08-16,Marketplace Review,Living Room Decor,Customer Support Response,Negative,2,Yes,"The support team was polite, but the response time was slow. I would probably mention this in a future review."
+REV000369,CUST00181,2025-12-02,Website Review,Sustainable Accessories,Packaging Waste,Negative,1,Yes,"The item was fine, but there was too much packaging waste. This affected my overall experience with the brand."
+REV000370,CUST00006,2025-10-10,Website Review,Living Room Decor,Customer Support Response,Negative,3,Yes,"The support team was polite, but the response time was slow. This affected my overall experience with the brand."
+REV000371,CUST00283,2025-01-22,Website Review,Sustainable Accessories,Product Quality,Negative,1,Yes,"I expected better material quality from this sustainable accessories item. As a repeat customer, this stood out to me."
+REV000372,CUST00439,2025-05-25,Website Review,Bathroom Essentials,Sizing/Dimensions Mismatch,Negative,3,No,The dimensions were not clear enough before purchase.
+REV000373,CUST00327,2025-10-24,Website Review,Cleaning Tools,Loved Sustainability,Positive,5,Yes,I appreciate the sustainable materials and mission behind the brand. I would probably mention this in a future review.
+REV000374,CUST00014,2025-05-29,Marketplace Review,Sustainable Accessories,Customer Support Response,Negative,2,Yes,Customer support took too long to respond. I bought it through the marketplace review channel.
+REV000375,CUST00106,2025-06-20,Website Review,Cleaning Tools,Packaging Waste,Negative,1,Yes,"The item was fine, but there was too much packaging waste. I hope this gets improved soon."
+REV000376,CUST00337,2025-11-29,Website Review,Bedroom Decor,Shipping Delay,Negative,1,Yes,My package for the bedroom decor items came several days late.
+REV000377,CUST00240,2025-10-13,Website Review,Bedroom Decor,Sizing/Dimensions Mismatch,Negative,2,Yes,The product did not match the size information I thought I saw online.
+REV000378,CUST00222,2025-10-14,Website Review,Bathroom Essentials,Packaging Waste,Negative,3,Yes,I wish the packaging used less plastic. I bought it through the website review channel.
+REV000379,CUST00283,2025-01-02,Website Review,Living Room Decor,Price Concern,Neutral,2,Yes,I expected a better value for what I paid.
+REV000380,CUST00463,2025-07-20,Marketplace Review,Bathroom Essentials,Shipping Delay,Negative,1,Yes,"I like the product, but shipping was delayed and I was not updated. I hope this gets improved soon."
+REV000381,CUST00132,2025-11-18,Website Review,Bathroom Essentials,Shipping Delay,Negative,3,Yes,The delivery for my bathroom essentials purchase took too long. I hope this gets improved soon.
+REV000382,CUST00067,2025-11-12,Website Review,Bedroom Decor,Damaged on Arrival,Negative,2,Yes,The product was broken when I opened the package. I bought it through the website review channel.
+REV000383,CUST00245,2025-04-23,Website Review,Cleaning Tools,Packaging Waste,Negative,3,Yes,"For a sustainable brand, the packaging felt excessive. This affected my overall experience with the brand."
+REV000384,CUST00064,2025-05-20,Marketplace Review,Living Room Decor,Product Quality,Negative,1,No,"The item looks good online, but in person it feels cheap."
+REV000385,CUST00135,2025-12-28,Marketplace Review,Living Room Decor,Shipping Delay,Negative,1,Yes,My living room decor order arrived much later than expected. I bought it through the marketplace review channel.
+REV000386,CUST00046,2025-05-15,Website Review,Living Room Decor,Damaged on Arrival,Negative,2,Yes,I received my order with visible damage on the item. I would probably mention this in a future review.
+REV000387,CUST00072,2025-01-10,Marketplace Review,Bathroom Essentials,Damaged on Arrival,Negative,1,Yes,The product was broken when I opened the package. I hope this gets improved soon.
+REV000388,CUST00196,2025-11-18,Marketplace Review,Sustainable Accessories,Loved Design,Positive,5,Yes,I love the look and design of this sustainable accessories item. This affected my overall experience with the brand.
+REV000389,CUST00067,2025-05-13,Website Review,Cleaning Tools,Sizing/Dimensions Mismatch,Negative,3,Yes,The item dimensions were smaller than I expected from the listing. I would probably mention this in a future review.
+REV000390,CUST00068,2025-10-18,Marketplace Review,Kitchen Storage,Product Quality,Negative,2,Yes,I expected better material quality from this kitchen storage item. This affected my overall experience with the brand.
+REV000391,CUST00199,2025-06-10,Website Review,Living Room Decor,Price Concern,Negative,3,Yes,"The product is nice, though I am not sure it is worth the price. I bought it through the website review channel."
+REV000392,CUST00494,2025-02-05,Website Review,Sustainable Accessories,Missing Parts,Negative,1,Yes,I could not fully use the item because pieces were missing. I bought it through the website review channel.
+REV000393,CUST00119,2025-05-02,Website Review,Bedroom Decor,Packaging Waste,Negative,1,Yes,I wish the packaging used less plastic.
+REV000394,CUST00348,2025-02-20,Website Review,Bathroom Essentials,Customer Support Response,Negative,2,Yes,It took multiple messages before my issue was addressed. This affected my overall experience with the brand.
+REV000395,CUST00193,2025-03-26,Website Review,Bedroom Decor,Product Quality,Negative,1,Yes,"The product does not feel durable enough for the price. As a repeat customer, this stood out to me."
+REV000396,CUST00159,2025-04-15,Website Review,Cleaning Tools,Customer Support Response,Negative,3,Yes,"I contacted support but did not get a helpful answer quickly. As a repeat customer, this stood out to me."
+REV000397,CUST00025,2025-05-11,Website Review,Sustainable Accessories,Shipping Delay,Negative,1,Yes,My sustainable accessories order arrived much later than expected. This affected my overall experience with the brand.
+REV000398,CUST00348,2025-08-08,Website Review,Cleaning Tools,Wrong Item Received,Negative,2,Yes,I received the wrong item in my order. This affected my overall experience with the brand.
+REV000399,CUST00216,2025-04-11,Marketplace Review,Sustainable Accessories,Product Quality,Negative,2,Yes,"The item looks good online, but in person it feels cheap. As a repeat customer, this stood out to me."
+REV000400,CUST00250,2025-05-20,Website Review,Bathroom Essentials,Shipping Delay,Negative,3,Yes,My package for the bathroom essentials items came several days late. I bought it through the website review channel.
+REV000401,CUST00296,2025-07-01,Website Review,Sustainable Accessories,Packaging Waste,Negative,2,Yes,The packaging did not match the eco-friendly promise. I would probably mention this in a future review.
+REV000402,CUST00091,2025-01-17,Website Review,Living Room Decor,Price Concern,Neutral,3,Yes,The item seems overpriced compared with similar options. I hope this gets improved soon.
+REV000403,CUST00172,2025-10-04,Website Review,Cleaning Tools,Customer Support Response,Negative,3,Yes,"The support team was polite, but the response time was slow. This affected my overall experience with the brand."
+REV000404,CUST00381,2025-03-04,Website Review,Bedroom Decor,Missing Parts,Negative,3,Yes,I could not fully use the item because pieces were missing. I hope this gets improved soon.
+REV000405,CUST00180,2025-03-13,Website Review,Kitchen Storage,Shipping Delay,Negative,2,Yes,The delivery for my kitchen storage purchase took too long. I bought it through the website review channel.
+REV000406,CUST00423,2025-06-03,Marketplace Review,Kitchen Storage,Customer Support Response,Negative,3,Yes,"The support team was polite, but the response time was slow. I would probably mention this in a future review."
+REV000407,CUST00035,2025-02-20,Marketplace Review,Bathroom Essentials,Product Quality,Negative,1,Yes,The product does not feel durable enough for the price. I hope this gets improved soon.
+REV000408,CUST00051,2025-04-08,Marketplace Review,Kitchen Storage,Packaging Waste,Negative,2,Yes,I wish the packaging used less plastic. This affected my overall experience with the brand.
+REV000409,CUST00340,2025-11-22,Marketplace Review,Kitchen Storage,Packaging Waste,Negative,1,Yes,The packaging did not match the eco-friendly promise.
+REV000410,CUST00344,2025-01-24,Website Review,Cleaning Tools,Missing Parts,Negative,1,Yes,I could not fully use the item because pieces were missing. This affected my overall experience with the brand.
+REV000411,CUST00015,2025-03-19,Marketplace Review,Bathroom Essentials,Price Concern,Negative,3,Yes,"I like the concept, but the price feels a little high. I hope this gets improved soon."
+REV000412,CUST00233,2025-04-20,Website Review,Kitchen Storage,Wrong Item Received,Negative,3,Yes,I got the wrong version of the product. I hope this gets improved soon.
+REV000413,CUST00160,2025-05-29,Website Review,Sustainable Accessories,Product Quality,Negative,2,Yes,"I expected better material quality from this sustainable accessories item. As a loyal customer, this stood out to me."
+REV000414,CUST00413,2025-09-19,Website Review,Living Room Decor,Damaged on Arrival,Negative,2,Yes,The living room decor product looked scratched right out of the box. I hope this gets improved soon.
+REV000415,CUST00169,2025-05-28,Marketplace Review,Bedroom Decor,Product Quality,Negative,3,Yes,I expected better material quality from this bedroom decor item. This affected my overall experience with the brand.
+REV000416,CUST00120,2025-05-13,Website Review,Living Room Decor,Website Usability,Negative,2,Yes,"I had trouble navigating the site while shopping for living room decor. As a new customer, this stood out to me."
+REV000417,CUST00117,2025-03-30,Website Review,Kitchen Storage,Shipping Delay,Negative,2,Yes,My package for the kitchen storage items came several days late. I bought it through the website review channel.
+REV000418,CUST00024,2025-11-21,Marketplace Review,Bedroom Decor,Packaging Waste,Negative,3,Yes,The packaging did not match the eco-friendly promise. I bought it through the marketplace review channel.
+REV000419,CUST00226,2025-03-19,Website Review,Bedroom Decor,Loved Sustainability,Positive,5,Yes,I bought this because I value the eco-friendly approach. I would probably mention this in a future review.
+REV000420,CUST00227,2025-08-31,Marketplace Review,Bedroom Decor,Sizing/Dimensions Mismatch,Negative,2,Yes,The item dimensions were smaller than I expected from the listing. I bought it through the marketplace review channel.
+REV000421,CUST00308,2025-06-15,Website Review,Bedroom Decor,Shipping Delay,Negative,1,Yes,The delivery for my bedroom decor purchase took too long. I bought it through the website review channel.
+REV000422,CUST00338,2025-08-16,Website Review,Living Room Decor,Damaged on Arrival,Negative,2,Yes,The product was broken when I opened the package. I would probably mention this in a future review.
+REV000423,CUST00080,2025-02-21,Marketplace Review,Cleaning Tools,Product Quality,Negative,2,Yes,"The design is nice, but the quality of the cleaning tools item feels lower than expected. I would probably mention this in a future review."
+REV000424,CUST00470,2025-04-09,Marketplace Review,Bedroom Decor,Shipping Delay,Negative,1,Yes,The delivery for my bedroom decor purchase took too long. I hope this gets improved soon.
+REV000425,CUST00334,2025-09-06,Website Review,Living Room Decor,Damaged on Arrival,Negative,2,Yes,"The product was broken when I opened the package. As a repeat customer, this stood out to me."
+REV000426,CUST00199,2025-12-14,Website Review,Bedroom Decor,Damaged on Arrival,Negative,2,Yes,I received my order with visible damage on the item. This affected my overall experience with the brand.
+REV000427,CUST00197,2025-10-05,Website Review,Bedroom Decor,Wrong Item Received,Negative,3,Yes,I got the wrong version of the product. I hope this gets improved soon.
+REV000428,CUST00125,2025-01-07,Marketplace Review,Kitchen Storage,Missing Parts,Negative,1,Yes,"The package did not include all components. As a at-risk customer, this stood out to me."
+REV000429,CUST00309,2025-03-25,Marketplace Review,Kitchen Storage,Damaged on Arrival,Negative,2,Yes,"I received my order with visible damage on the item. As a repeat customer, this stood out to me."
+REV000430,CUST00025,2025-03-05,Website Review,Living Room Decor,Product Quality,Negative,2,Yes,"The design is nice, but the quality of the living room decor item feels lower than expected. This affected my overall experience with the brand."
+REV000431,CUST00073,2025-07-02,Website Review,Bedroom Decor,Shipping Delay,Negative,2,Yes,"I like the product, but shipping was delayed and I was not updated. This affected my overall experience with the brand."
+REV000432,CUST00330,2025-04-11,Marketplace Review,Kitchen Storage,Loved Sustainability,Positive,5,Yes,I bought this because I value the eco-friendly approach. I would probably mention this in a future review.
+REV000433,CUST00121,2025-09-30,Website Review,Bedroom Decor,Website Usability,Negative,3,No,It was hard to find product details on the website.
+REV000434,CUST00203,2025-07-21,Website Review,Bedroom Decor,Product Quality,Negative,1,Yes,"The design is nice, but the quality of the bedroom decor item feels lower than expected. I bought it through the website review channel."
+REV000435,CUST00472,2025-06-16,Marketplace Review,Kitchen Storage,Loved Sustainability,Positive,5,Yes,I bought this because I value the eco-friendly approach. I bought it through the marketplace review channel.
+REV000436,CUST00175,2025-03-16,Website Review,Living Room Decor,Shipping Delay,Negative,2,Yes,"I like the product, but shipping was delayed and I was not updated. I would probably mention this in a future review."
+REV000437,CUST00017,2025-01-22,Website Review,Bedroom Decor,Shipping Delay,Negative,3,Yes,"I like the product, but shipping was delayed and I was not updated. This affected my overall experience with the brand."
+REV000438,CUST00012,2025-10-08,Website Review,Living Room Decor,Website Usability,Neutral,2,Yes,"I had trouble navigating the site while shopping for living room decor. As a new customer, this stood out to me."
+REV000439,CUST00469,2025-10-08,Marketplace Review,Bedroom Decor,Damaged on Arrival,Negative,2,Yes,The product was broken when I opened the package. This affected my overall experience with the brand.
+REV000440,CUST00287,2025-12-11,Website Review,Sustainable Accessories,Shipping Delay,Negative,2,Yes,My sustainable accessories order arrived much later than expected. I hope this gets improved soon.
+REV000441,CUST00211,2025-10-06,Marketplace Review,Sustainable Accessories,Product Quality,Negative,3,Yes,The product does not feel durable enough for the price.
+REV000442,CUST00028,2025-12-11,Website Review,Bedroom Decor,Website Usability,Negative,2,Yes,The website checkout experience was confusing. This affected my overall experience with the brand.
+REV000443,CUST00486,2025-11-19,Website Review,Bedroom Decor,Loved Sustainability,Positive,5,Yes,"The sustainability aspect made me choose BrightNest. As a new customer, this stood out to me."
+REV000444,CUST00123,2025-09-20,Marketplace Review,Sustainable Accessories,Packaging Waste,Negative,3,Yes,The packaging did not match the eco-friendly promise. This affected my overall experience with the brand.
+REV000445,CUST00413,2025-11-11,Website Review,Kitchen Storage,Shipping Delay,Negative,1,Yes,The delivery for my kitchen storage purchase took too long. I bought it through the website review channel.
+REV000446,CUST00055,2025-06-04,Website Review,Bathroom Essentials,Customer Support Response,Negative,1,Yes,I contacted support but did not get a helpful answer quickly. This affected my overall experience with the brand.
+REV000447,CUST00244,2025-11-27,Marketplace Review,Kitchen Storage,Loved Sustainability,Positive,5,Yes,I bought this because I value the eco-friendly approach. I bought it through the marketplace review channel.
+REV000448,CUST00267,2025-04-17,Website Review,Living Room Decor,Shipping Delay,Negative,2,Yes,"The delivery for my living room decor purchase took too long. As a at-risk customer, this stood out to me."
+REV000449,CUST00272,2025-11-08,Website Review,Bathroom Essentials,Missing Parts,Negative,1,Yes,"My bathroom essentials item was missing parts needed for assembly. As a at-risk customer, this stood out to me."
+REV000450,CUST00207,2025-03-30,Marketplace Review,Bathroom Essentials,Sizing/Dimensions Mismatch,Negative,1,No,"The product did not match the size information I thought I saw online. As a at-risk customer, this stood out to me."
+REV000451,CUST00099,2025-01-13,Website Review,Kitchen Storage,Sizing/Dimensions Mismatch,Negative,3,Yes,The dimensions were not clear enough before purchase.
+REV000452,CUST00104,2025-03-03,Marketplace Review,Bathroom Essentials,Damaged on Arrival,Negative,1,Yes,The product was broken when I opened the package.
+REV000453,CUST00216,2025-03-15,Website Review,Bathroom Essentials,Damaged on Arrival,Negative,1,No,"The product was broken when I opened the package. As a repeat customer, this stood out to me."
+REV000454,CUST00445,2025-10-02,Website Review,Kitchen Storage,Product Quality,Negative,1,Yes,"The item looks good online, but in person it feels cheap. I hope this gets improved soon."
+REV000455,CUST00482,2025-07-15,Website Review,Living Room Decor,Product Quality,Negative,1,Yes,"The product does not feel durable enough for the price. As a loyal customer, this stood out to me."
+REV000456,CUST00119,2025-03-21,Marketplace Review,Sustainable Accessories,Product Quality,Negative,3,Yes,"The design is nice, but the quality of the sustainable accessories item feels lower than expected. As a repeat customer, this stood out to me."
+REV000457,CUST00282,2025-01-06,Website Review,Living Room Decor,Sizing/Dimensions Mismatch,Negative,2,Yes,The product did not match the size information I thought I saw online. I bought it through the website review channel.
+REV000458,CUST00454,2025-06-12,Marketplace Review,Bedroom Decor,Missing Parts,Negative,1,Yes,The product arrived incomplete. This affected my overall experience with the brand.
+REV000459,CUST00492,2025-03-07,Website Review,Sustainable Accessories,Packaging Waste,Negative,2,No,"I wish the packaging used less plastic. As a repeat customer, this stood out to me."
+REV000460,CUST00140,2025-07-04,Marketplace Review,Bedroom Decor,Missing Parts,Negative,2,No,The package did not include all components. I would probably mention this in a future review.
+REV000461,CUST00469,2025-09-23,Website Review,Living Room Decor,Product Quality,Negative,2,Yes,"The item looks good online, but in person it feels cheap. I would probably mention this in a future review."
+REV000462,CUST00242,2025-07-19,Marketplace Review,Cleaning Tools,Price Concern,Negative,2,Yes,The item seems overpriced compared with similar options. This affected my overall experience with the brand.
+REV000463,CUST00314,2025-04-15,Website Review,Cleaning Tools,Product Quality,Negative,1,Yes,"The design is nice, but the quality of the cleaning tools item feels lower than expected. I would probably mention this in a future review."
+REV000464,CUST00059,2025-08-18,Website Review,Sustainable Accessories,Packaging Waste,Negative,3,Yes,"The item was fine, but there was too much packaging waste. As a new customer, this stood out to me."
+REV000465,CUST00405,2025-12-03,Marketplace Review,Kitchen Storage,Product Quality,Negative,2,Yes,The product does not feel durable enough for the price. This affected my overall experience with the brand.
+REV000466,CUST00388,2025-02-14,Website Review,Living Room Decor,Missing Parts,Negative,2,Yes,My living room decor item was missing parts needed for assembly. I would probably mention this in a future review.
+REV000467,CUST00208,2025-05-16,Website Review,Bedroom Decor,Shipping Delay,Negative,1,Yes,"I like the product, but shipping was delayed and I was not updated. I hope this gets improved soon."
+REV000468,CUST00361,2025-08-03,Marketplace Review,Sustainable Accessories,Packaging Waste,Negative,1,Yes,The packaging did not match the eco-friendly promise. I hope this gets improved soon.
+REV000469,CUST00462,2025-03-22,Website Review,Bedroom Decor,Product Quality,Negative,1,Yes,"The item looks good online, but in person it feels cheap. I bought it through the website review channel."
+REV000470,CUST00251,2025-06-17,Marketplace Review,Kitchen Storage,Customer Support Response,Negative,2,Yes,It took multiple messages before my issue was addressed.
+REV000471,CUST00352,2025-03-03,Website Review,Sustainable Accessories,Shipping Delay,Negative,1,Yes,My sustainable accessories order arrived much later than expected. I would probably mention this in a future review.
+REV000472,CUST00430,2025-06-10,Marketplace Review,Bathroom Essentials,Product Quality,Negative,3,Yes,I expected better material quality from this bathroom essentials item. This affected my overall experience with the brand.
+REV000473,CUST00199,2025-05-12,Marketplace Review,Sustainable Accessories,Sizing/Dimensions Mismatch,Negative,2,Yes,"The product did not match the size information I thought I saw online. As a repeat customer, this stood out to me."
+REV000474,CUST00052,2025-03-13,Website Review,Living Room Decor,Shipping Delay,Negative,1,No,My package for the living room decor items came several days late. I bought it through the website review channel.
+REV000475,CUST00240,2025-02-06,Marketplace Review,Living Room Decor,Shipping Delay,Negative,2,No,"I like the product, but shipping was delayed and I was not updated. I bought it through the marketplace review channel."
+REV000476,CUST00403,2025-11-08,Marketplace Review,Bedroom Decor,Damaged on Arrival,Negative,2,Yes,My bedroom decor item arrived damaged. I hope this gets improved soon.
+REV000477,CUST00406,2025-12-19,Marketplace Review,Cleaning Tools,Product Quality,Negative,2,Yes,The product does not feel durable enough for the price. I would probably mention this in a future review.
+REV000478,CUST00477,2025-12-09,Website Review,Living Room Decor,Loved Design,Positive,5,Yes,I am very happy with how this product looks in my space. This affected my overall experience with the brand.
+REV000479,CUST00398,2025-09-04,Website Review,Kitchen Storage,Loved Design,Positive,5,Yes,I am very happy with how this product looks in my space. I bought it through the website review channel.
+REV000480,CUST00343,2025-04-24,Website Review,Living Room Decor,Website Usability,Neutral,3,Yes,The product dimensions were not easy to locate on the product page.
+REV000481,CUST00391,2025-10-10,Website Review,Kitchen Storage,Customer Support Response,Negative,3,Yes,"The support team was polite, but the response time was slow. I hope this gets improved soon."
+REV000482,CUST00440,2025-10-18,Marketplace Review,Sustainable Accessories,Missing Parts,Negative,2,Yes,The package did not include all components. This affected my overall experience with the brand.
+REV000483,CUST00133,2025-05-23,Website Review,Living Room Decor,Missing Parts,Negative,2,No,The product arrived incomplete. This affected my overall experience with the brand.
+REV000484,CUST00019,2025-03-14,Marketplace Review,Bathroom Essentials,Shipping Delay,Negative,1,Yes,My package for the bathroom essentials items came several days late. This affected my overall experience with the brand.
+REV000485,CUST00087,2025-12-25,Website Review,Cleaning Tools,Damaged on Arrival,Negative,2,Yes,"The cleaning tools product looked scratched right out of the box. As a repeat customer, this stood out to me."
+REV000486,CUST00496,2025-03-23,Marketplace Review,Bathroom Essentials,Missing Parts,Negative,3,Yes,"My bathroom essentials item was missing parts needed for assembly. As a new customer, this stood out to me."
+REV000487,CUST00430,2025-05-19,Website Review,Kitchen Storage,Wrong Item Received,Negative,2,Yes,The product delivered did not match what I purchased. I would probably mention this in a future review.
+REV000488,CUST00232,2025-12-24,Marketplace Review,Living Room Decor,Customer Support Response,Negative,2,Yes,"The support team was polite, but the response time was slow. As a loyal customer, this stood out to me."
+REV000489,CUST00450,2025-02-26,Website Review,Cleaning Tools,Loved Sustainability,Positive,4,Yes,I appreciate the sustainable materials and mission behind the brand. I would probably mention this in a future review.
+REV000490,CUST00011,2025-12-25,Website Review,Kitchen Storage,Damaged on Arrival,Negative,3,Yes,The kitchen storage product looked scratched right out of the box. I bought it through the website review channel.
+REV000491,CUST00389,2025-05-15,Marketplace Review,Bathroom Essentials,Sizing/Dimensions Mismatch,Negative,1,Yes,The product did not match the size information I thought I saw online. I hope this gets improved soon.
+REV000492,CUST00173,2025-12-23,Website Review,Living Room Decor,Website Usability,Neutral,3,Yes,I had trouble navigating the site while shopping for living room decor. I bought it through the website review channel.
+REV000493,CUST00434,2025-02-11,Marketplace Review,Sustainable Accessories,Shipping Delay,Negative,2,Yes,
+REV000494,CUST00128,2025-06-02,Marketplace Review,Living Room Decor,Packaging Waste,Negative,1,Yes,"The item was fine, but there was too much packaging waste. I hope this gets improved soon."
+REV000495,CUST00103,2025-08-31,Website Review,Cleaning Tools,Product Quality,Negative,3,Yes,I expected better material quality from this cleaning tools item. I would probably mention this in a future review.
+REV000496,CUST00411,2025-05-16,Marketplace Review,Living Room Decor,Sizing/Dimensions Mismatch,Negative,2,Yes,The dimensions were not clear enough before purchase. This affected my overall experience with the brand.
+REV000497,CUST00339,2025-11-25,Marketplace Review,Living Room Decor,Product Quality,Negative,3,Yes,I expected better material quality from this living room decor item. I would probably mention this in a future review.
+REV000498,CUST00474,2025-01-11,Marketplace Review,Living Room Decor,Loved Design,Positive,5,Yes,I am very happy with how this product looks in my space. I bought it through the marketplace review channel.
+REV000499,CUST00327,2025-01-24,Website Review,Kitchen Storage,Product Quality,Negative,2,Yes,I expected better material quality from this kitchen storage item. I would probably mention this in a future review.
+REV000500,CUST00377,2025-03-30,Website Review,Bathroom Essentials,Website Usability,Neutral,3,Yes,It was hard to find product details on the website. I hope this gets improved soon.
+REV000501,CUST00332,2025-02-06,Website Review,Living Room Decor,Customer Support Response,Negative,2,Yes,It took multiple messages before my issue was addressed. I would probably mention this in a future review.
+REV000502,CUST00123,2025-10-12,Website Review,Bedroom Decor,Shipping Delay,Negative,1,No,"I like the product, but shipping was delayed and I was not updated. I hope this gets improved soon."
+REV000503,CUST00074,2025-09-28,Website Review,Bathroom Essentials,Sizing/Dimensions Mismatch,Negative,1,No,The product did not match the size information I thought I saw online. I hope this gets improved soon.
+REV000504,CUST00177,2025-10-01,Website Review,Kitchen Storage,Price Concern,Neutral,2,Yes,"The product is nice, though I am not sure it is worth the price. This affected my overall experience with the brand."
+REV000505,CUST00092,2025-03-26,Marketplace Review,Bedroom Decor,Price Concern,Negative,2,Yes,"I expected a better value for what I paid. As a repeat customer, this stood out to me."
+REV000506,CUST00012,2025-04-05,Website Review,Bedroom Decor,Loved Sustainability,Positive,5,Yes,I like that the product feels aligned with environmentally conscious values. I would probably mention this in a future review.
+REV000507,CUST00111,2025-11-15,Website Review,Bedroom Decor,Sizing/Dimensions Mismatch,Negative,1,No,The item dimensions were smaller than I expected from the listing. This affected my overall experience with the brand.
+REV000508,CUST00115,2025-01-15,Website Review,Cleaning Tools,Website Usability,Negative,4,Yes,I had trouble navigating the site while shopping for cleaning tools.
+REV000509,CUST00318,2025-02-27,Marketplace Review,Bathroom Essentials,Product Quality,Negative,1,Yes,"The design is nice, but the quality of the bathroom essentials item feels lower than expected. I would probably mention this in a future review."
+REV000510,CUST00165,2025-10-14,Website Review,Living Room Decor,Customer Support Response,Negative,2,Yes,It took multiple messages before my issue was addressed. I bought it through the website review channel.
+REV000511,CUST00189,2025-05-11,Website Review,Living Room Decor,Loved Sustainability,Positive,5,Yes,I bought this because I value the eco-friendly approach. This affected my overall experience with the brand.
+REV000512,CUST00287,2025-07-10,Website Review,Bedroom Decor,Shipping Delay,Negative,3,Yes,"I like the product, but shipping was delayed and I was not updated. I would probably mention this in a future review."
+REV000513,CUST00244,2025-02-22,Website Review,Living Room Decor,Loved Design,Positive,5,Yes,"I love the look and design of this living room decor item. As a new customer, this stood out to me."
+REV000514,CUST00198,2025-12-31,Website Review,Bedroom Decor,Loved Design,Positive,5,Yes,I am very happy with how this product looks in my space. This affected my overall experience with the brand.
+REV000515,CUST00058,2025-07-25,Website Review,Bathroom Essentials,Shipping Delay,Negative,1,Yes,"I like the product, but shipping was delayed and I was not updated."
+REV000516,CUST00186,2025-04-27,Website Review,Bedroom Decor,Packaging Waste,Negative,2,Yes,"For a sustainable brand, the packaging felt excessive."
+REV000517,CUST00134,2025-06-11,Marketplace Review,Bathroom Essentials,Shipping Delay,Negative,1,Yes,"I like the product, but shipping was delayed and I was not updated. I bought it through the marketplace review channel."
+REV000518,CUST00167,2025-05-20,Marketplace Review,Bathroom Essentials,Packaging Waste,Negative,2,Yes,The packaging did not match the eco-friendly promise. I would probably mention this in a future review.
+REV000519,CUST00270,2025-01-16,Marketplace Review,Kitchen Storage,Damaged on Arrival,Negative,3,Yes,The kitchen storage product looked scratched right out of the box. I hope this gets improved soon.
+REV000520,CUST00017,2025-04-21,Marketplace Review,Bedroom Decor,Wrong Item Received,Negative,3,Yes,I got the wrong version of the product.
+REV000521,CUST00003,2025-06-05,Website Review,Living Room Decor,Product Quality,Negative,3,Yes,"The item looks good online, but in person it feels cheap. I would probably mention this in a future review."
+REV000522,CUST00238,2025-09-02,Website Review,Bedroom Decor,Loved Sustainability,Positive,4,Yes,"I like that the product feels aligned with environmentally conscious values. As a repeat customer, this stood out to me."
+REV000523,CUST00371,2025-02-02,Website Review,Kitchen Storage,Shipping Delay,Negative,3,Yes,My kitchen storage order arrived much later than expected. I hope this gets improved soon.
+REV000524,CUST00358,2025-05-11,Website Review,Living Room Decor,Product Quality,Negative,3,Yes,"The product does not feel durable enough for the price. As a new customer, this stood out to me."
+REV000525,CUST00237,2025-10-02,Website Review,Bathroom Essentials,Website Usability,Negative,3,Yes,The product dimensions were not easy to locate on the product page. I would probably mention this in a future review.
+REV000526,CUST00331,2025-05-26,Marketplace Review,Cleaning Tools,Loved Sustainability,Positive,5,Yes,"I like that the product feels aligned with environmentally conscious values. As a new customer, this stood out to me."
+REV000527,CUST00394,2025-06-28,Website Review,Bedroom Decor,Wrong Item Received,Negative,2,Yes,The product delivered did not match what I purchased. I bought it through the website review channel.
+REV000528,CUST00245,2025-09-02,Marketplace Review,Kitchen Storage,Damaged on Arrival,Negative,3,Yes,
+REV000529,CUST00161,2025-05-30,Website Review,Kitchen Storage,Shipping Delay,Negative,2,Yes,The delivery for my kitchen storage purchase took too long.
+REV000530,CUST00035,2025-08-23,Website Review,Cleaning Tools,Shipping Delay,Negative,3,Yes,My package for the cleaning tools items came several days late. This affected my overall experience with the brand.
+REV000531,CUST00412,2025-11-12,Marketplace Review,Sustainable Accessories,Loved Design,Positive,5,Yes,The product fits perfectly with my home aesthetic. I hope this gets improved soon.
+REV000532,CUST00073,2025-02-23,Website Review,Living Room Decor,Wrong Item Received,Negative,3,No,I got the wrong version of the product. I bought it through the website review channel.
+REV000533,CUST00481,2025-02-01,Website Review,Sustainable Accessories,Shipping Delay,Negative,2,No,"I like the product, but shipping was delayed and I was not updated. I bought it through the website review channel."
+REV000534,CUST00172,2025-08-21,Website Review,Bedroom Decor,Wrong Item Received,Negative,1,Yes,The product delivered did not match what I purchased. I would probably mention this in a future review.
+REV000535,CUST00130,2025-11-12,Website Review,Sustainable Accessories,Packaging Waste,Negative,1,Yes,"For a sustainable brand, the packaging felt excessive."
+REV000536,CUST00463,2025-12-16,Website Review,Sustainable Accessories,Loved Sustainability,Positive,5,Yes,
+REV000537,CUST00373,2025-09-13,Website Review,Kitchen Storage,Wrong Item Received,Negative,2,Yes,I received the wrong item in my order. This affected my overall experience with the brand.
+REV000538,CUST00382,2025-02-06,Website Review,Kitchen Storage,Loved Sustainability,Positive,4,Yes,The sustainability aspect made me choose BrightNest. I bought it through the website review channel.
+REV000539,CUST00315,2025-11-03,Website Review,Living Room Decor,Website Usability,Negative,3,Yes,The product dimensions were not easy to locate on the product page. I bought it through the website review channel.
+REV000540,CUST00405,2025-01-07,Website Review,Living Room Decor,Product Quality,Negative,3,Yes,I expected better material quality from this living room decor item. I would probably mention this in a future review.
+REV000541,CUST00095,2025-11-04,Website Review,Bathroom Essentials,Price Concern,Negative,2,Yes,"I like the concept, but the price feels a little high. As a new customer, this stood out to me."
+REV000542,CUST00004,2025-12-19,Website Review,Living Room Decor,Missing Parts,Negative,2,Yes,My living room decor item was missing parts needed for assembly.
+REV000543,CUST00278,2025-05-30,Website Review,Living Room Decor,Sizing/Dimensions Mismatch,Negative,1,Yes,The product did not match the size information I thought I saw online.
+REV000544,CUST00352,2025-11-11,Marketplace Review,Bathroom Essentials,Product Quality,Negative,3,Yes,"The design is nice, but the quality of the bathroom essentials item feels lower than expected."
+REV000545,CUST00418,2025-03-24,Website Review,Living Room Decor,Shipping Delay,Negative,1,Yes,"I like the product, but shipping was delayed and I was not updated."
+REV000546,CUST00246,2025-06-25,Marketplace Review,Cleaning Tools,Product Quality,Negative,3,Yes,"The design is nice, but the quality of the cleaning tools item feels lower than expected. I bought it through the marketplace review channel."
+REV000547,CUST00419,2025-08-04,Website Review,Kitchen Storage,Sizing/Dimensions Mismatch,Negative,2,Yes,The item dimensions were smaller than I expected from the listing. I would probably mention this in a future review.
+REV000548,CUST00338,2025-11-03,Website Review,Bedroom Decor,Shipping Delay,Negative,1,Yes,My bedroom decor order arrived much later than expected. I bought it through the website review channel.
+REV000549,CUST00151,2025-11-15,Website Review,Sustainable Accessories,Packaging Waste,Negative,2,Yes,"For a sustainable brand, the packaging felt excessive. I hope this gets improved soon."
+REV000550,CUST00424,2025-11-20,Marketplace Review,Sustainable Accessories,Loved Design,Positive,5,Yes,"I love the look and design of this sustainable accessories item. As a repeat customer, this stood out to me."
+REV000551,CUST00483,2025-01-27,Website Review,Bathroom Essentials,Product Quality,Negative,2,Yes,"The item looks good online, but in person it feels cheap. This affected my overall experience with the brand."
+REV000552,CUST00218,2025-10-12,Website Review,Bedroom Decor,Customer Support Response,Negative,1,Yes,It took multiple messages before my issue was addressed. I would probably mention this in a future review.
+REV000553,CUST00110,2025-09-11,Website Review,Cleaning Tools,Customer Support Response,Negative,3,Yes,It took multiple messages before my issue was addressed. I would probably mention this in a future review.
+REV000554,CUST00317,2025-04-21,Marketplace Review,Cleaning Tools,Loved Sustainability,Positive,4,Yes,I like that the product feels aligned with environmentally conscious values. I bought it through the marketplace review channel.
+REV000555,CUST00025,2025-12-21,Website Review,Sustainable Accessories,Packaging Waste,Negative,2,Yes,I wish the packaging used less plastic. This affected my overall experience with the brand.
+REV000556,CUST00112,2025-05-03,Website Review,Kitchen Storage,Website Usability,Negative,2,Yes,It was hard to find product details on the website.
+REV000557,CUST00453,2025-03-12,Website Review,Living Room Decor,Wrong Item Received,Negative,2,Yes,"My order included a different item than the one shown online. As a repeat customer, this stood out to me."
+REV000558,CUST00315,2025-04-27,Marketplace Review,Living Room Decor,Damaged on Arrival,Negative,1,Yes,My living room decor item arrived damaged. This affected my overall experience with the brand.
+REV000559,CUST00228,2025-09-09,Website Review,Bedroom Decor,Product Quality,Negative,2,Yes,"The design is nice, but the quality of the bedroom decor item feels lower than expected."
+REV000560,CUST00096,2025-06-16,Website Review,Bedroom Decor,Price Concern,Neutral,4,Yes,"The item seems overpriced compared with similar options. As a new customer, this stood out to me."
+REV000561,CUST00163,2025-05-06,Website Review,Bathroom Essentials,Missing Parts,Negative,3,Yes,The product arrived incomplete. I would probably mention this in a future review.
+REV000562,CUST00359,2025-05-31,Website Review,Living Room Decor,Loved Sustainability,Positive,5,Yes,I bought this because I value the eco-friendly approach. I hope this gets improved soon.
+REV000563,CUST00156,2025-08-02,Website Review,Sustainable Accessories,Missing Parts,Negative,3,Yes,The package did not include all components. This affected my overall experience with the brand.
+REV000564,CUST00096,2025-12-08,Website Review,Bedroom Decor,Wrong Item Received,Negative,1,Yes,My order included a different item than the one shown online. I bought it through the website review channel.
+REV000565,CUST00126,2025-06-14,Website Review,Cleaning Tools,Loved Design,Positive,5,Yes,The design feels modern and thoughtful.
+REV000566,CUST00221,2025-05-31,Website Review,Bedroom Decor,Price Concern,Negative,2,Yes,"I like the concept, but the price feels a little high. I hope this gets improved soon."
+REV000567,CUST00164,2025-10-14,Website Review,Sustainable Accessories,Sizing/Dimensions Mismatch,Negative,2,Yes,The product did not match the size information I thought I saw online. This affected my overall experience with the brand.
+REV000568,CUST00458,2025-11-08,Website Review,Kitchen Storage,Loved Sustainability,Positive,5,Yes,"I like that the product feels aligned with environmentally conscious values. As a repeat customer, this stood out to me."
+REV000569,CUST00195,2025-09-04,Website Review,Kitchen Storage,Product Quality,Negative,3,Yes,
+REV000570,CUST00263,2025-09-28,Marketplace Review,Sustainable Accessories,Price Concern,Negative,2,Yes,"The product is nice, though I am not sure it is worth the price. I hope this gets improved soon."
+REV000571,CUST00317,2025-05-01,Website Review,Cleaning Tools,Damaged on Arrival,Negative,3,Yes,My cleaning tools item arrived damaged. This affected my overall experience with the brand.
+REV000572,CUST00112,2025-12-13,Marketplace Review,Cleaning Tools,Loved Design,Positive,5,Yes,"I am very happy with how this product looks in my space. As a new customer, this stood out to me."
+REV000573,CUST00343,2025-07-06,Marketplace Review,Cleaning Tools,Shipping Delay,Negative,2,Yes,My package for the cleaning tools items came several days late.
+REV000574,CUST00353,2025-12-24,Website Review,Kitchen Storage,Shipping Delay,Negative,2,Yes,My package for the kitchen storage items came several days late. I would probably mention this in a future review.
+REV000575,CUST00388,2025-07-21,Website Review,Living Room Decor,Website Usability,Negative,2,Yes,The product dimensions were not easy to locate on the product page.
+REV000576,CUST00477,2025-09-28,Website Review,Sustainable Accessories,Customer Support Response,Negative,1,Yes,"The support team was polite, but the response time was slow. As a new customer, this stood out to me."
+REV000577,CUST00362,2025-12-05,Website Review,Bathroom Essentials,Product Quality,Negative,2,Yes,The product does not feel durable enough for the price. I would probably mention this in a future review.
+REV000578,CUST00034,2025-11-25,Website Review,Kitchen Storage,Price Concern,Neutral,3,No,"I like the concept, but the price feels a little high. This affected my overall experience with the brand."
+REV000579,CUST00425,2025-09-15,Website Review,Bathroom Essentials,Damaged on Arrival,Negative,2,No,"I received my order with visible damage on the item. As a loyal customer, this stood out to me."
+REV000580,CUST00045,2025-02-11,Website Review,Bedroom Decor,Wrong Item Received,Negative,3,Yes,The product delivered did not match what I purchased. This affected my overall experience with the brand.
+REV000581,CUST00056,2025-02-13,Website Review,Sustainable Accessories,Damaged on Arrival,Negative,1,Yes,I received my order with visible damage on the item.
+REV000582,CUST00137,2025-01-27,Website Review,Bathroom Essentials,Product Quality,Negative,2,No,"The item looks good online, but in person it feels cheap. I bought it through the website review channel."
+REV000583,CUST00037,2025-10-20,Website Review,Living Room Decor,Wrong Item Received,Negative,1,Yes,The product delivered did not match what I purchased. I would probably mention this in a future review.
+REV000584,CUST00065,2025-02-27,Marketplace Review,Kitchen Storage,Price Concern,Negative,2,Yes,The item seems overpriced compared with similar options. I would probably mention this in a future review.
+REV000585,CUST00316,2025-04-10,Website Review,Bathroom Essentials,Shipping Delay,Negative,2,No,"The delivery for my bathroom essentials purchase took too long. As a new customer, this stood out to me."
+REV000586,CUST00016,2025-04-20,Marketplace Review,Kitchen Storage,Shipping Delay,Negative,1,No,My kitchen storage order arrived much later than expected. I bought it through the marketplace review channel.
+REV000587,CUST00318,2025-10-13,Website Review,Living Room Decor,Damaged on Arrival,Negative,2,Yes,My living room decor item arrived damaged. I hope this gets improved soon.
+REV000588,CUST00199,2025-12-02,Website Review,Bathroom Essentials,Wrong Item Received,Negative,3,Yes,I received the wrong item in my order. I would probably mention this in a future review.
+REV000589,CUST00494,2025-04-18,Website Review,Kitchen Storage,Product Quality,Negative,2,Yes,"The design is nice, but the quality of the kitchen storage item feels lower than expected. This affected my overall experience with the brand."
+REV000590,CUST00120,2025-06-17,Website Review,Living Room Decor,Website Usability,Neutral,2,Yes,"The website checkout experience was confusing. As a new customer, this stood out to me."
+REV000591,CUST00483,2025-05-31,Marketplace Review,Sustainable Accessories,Packaging Waste,Negative,3,Yes,"For a sustainable brand, the packaging felt excessive. As a repeat customer, this stood out to me."
+REV000592,CUST00366,2025-11-08,Website Review,Bedroom Decor,Loved Sustainability,Positive,5,Yes,The sustainability aspect made me choose BrightNest.
+REV000593,CUST00116,2025-02-13,Website Review,Living Room Decor,Damaged on Arrival,Negative,2,Yes,My living room decor item arrived damaged.
+REV000594,CUST00470,2025-04-13,Marketplace Review,Kitchen Storage,Loved Design,Positive,5,Yes,The product fits perfectly with my home aesthetic. I would probably mention this in a future review.
+REV000595,CUST00298,2025-05-15,Website Review,Living Room Decor,Missing Parts,Negative,3,Yes,"My living room decor item was missing parts needed for assembly. As a new customer, this stood out to me."
+REV000596,CUST00042,2025-12-18,Website Review,Bedroom Decor,Shipping Delay,Negative,3,Yes,The delivery for my bedroom decor purchase took too long. I would probably mention this in a future review.
+REV000597,CUST00101,2025-03-02,Website Review,Bathroom Essentials,Shipping Delay,Negative,1,Yes,The delivery for my bathroom essentials purchase took too long. I would probably mention this in a future review.
+REV000598,CUST00126,2025-02-03,Website Review,Living Room Decor,Website Usability,Negative,3,Yes,It was hard to find product details on the website. I hope this gets improved soon.
+REV000599,CUST00401,2025-05-04,Website Review,Bedroom Decor,Wrong Item Received,Negative,3,Yes,My order included a different item than the one shown online. This affected my overall experience with the brand.
+REV000600,CUST00453,2025-12-23,Website Review,Sustainable Accessories,Damaged on Arrival,Negative,1,No,My sustainable accessories item arrived damaged. I hope this gets improved soon.
+REV000601,CUST00082,2025-03-29,Marketplace Review,Living Room Decor,Shipping Delay,Negative,2,Yes,"I like the product, but shipping was delayed and I was not updated."
+REV000602,CUST00124,2025-12-26,Marketplace Review,Living Room Decor,Loved Sustainability,Positive,4,No,"I appreciate the sustainable materials and mission behind the brand. As a at-risk customer, this stood out to me."
+REV000603,CUST00185,2025-03-05,Website Review,Bathroom Essentials,Sizing/Dimensions Mismatch,Negative,1,Yes,
+REV000604,CUST00197,2025-05-15,Website Review,Bathroom Essentials,Damaged on Arrival,Negative,2,Yes,My bathroom essentials item arrived damaged. I would probably mention this in a future review.
+REV000605,CUST00416,2025-10-24,Website Review,Sustainable Accessories,Loved Sustainability,Positive,5,Yes,I bought this because I value the eco-friendly approach. I hope this gets improved soon.
+REV000606,CUST00231,2025-02-24,Website Review,Kitchen Storage,Price Concern,Negative,3,Yes,I expected a better value for what I paid. I bought it through the website review channel.
+REV000607,CUST00392,2025-10-27,Website Review,Sustainable Accessories,Damaged on Arrival,Negative,1,No,My sustainable accessories item arrived damaged. I bought it through the website review channel.
+REV000608,CUST00452,2025-12-06,Website Review,Living Room Decor,Product Quality,Negative,3,Yes,"The design is nice, but the quality of the living room decor item feels lower than expected. As a repeat customer, this stood out to me."
+REV000609,CUST00085,2025-10-09,Website Review,Kitchen Storage,Shipping Delay,Negative,1,Yes,The delivery for my kitchen storage purchase took too long. I hope this gets improved soon.
+REV000610,CUST00301,2025-09-30,Website Review,Bedroom Decor,Price Concern,Neutral,2,Yes,"I like the concept, but the price feels a little high."
+REV000611,CUST00035,2025-06-06,Marketplace Review,Sustainable Accessories,Wrong Item Received,Negative,2,Yes,I received the wrong item in my order. I bought it through the marketplace review channel.
+REV000612,CUST00293,2025-09-09,Website Review,Cleaning Tools,Customer Support Response,Negative,2,Yes,It took multiple messages before my issue was addressed. This affected my overall experience with the brand.
+REV000613,CUST00402,2025-05-28,Website Review,Sustainable Accessories,Wrong Item Received,Negative,2,Yes,I got the wrong version of the product. I hope this gets improved soon.
+REV000614,CUST00284,2025-07-07,Website Review,Bathroom Essentials,Customer Support Response,Negative,2,Yes,"The support team was polite, but the response time was slow. This affected my overall experience with the brand."
+REV000615,CUST00143,2025-09-17,Website Review,Bedroom Decor,Sizing/Dimensions Mismatch,Negative,1,Yes,The dimensions were not clear enough before purchase. I would probably mention this in a future review.
+REV000616,CUST00255,2025-01-07,Website Review,Bedroom Decor,Product Quality,Negative,2,Yes,I expected better material quality from this bedroom decor item. This affected my overall experience with the brand.
+REV000617,CUST00299,2025-03-10,Marketplace Review,Bathroom Essentials,Product Quality,Negative,1,Yes,I expected better material quality from this bathroom essentials item. I hope this gets improved soon.
+REV000618,CUST00402,2025-05-12,Website Review,Kitchen Storage,Customer Support Response,Negative,1,Yes,"It took multiple messages before my issue was addressed. As a repeat customer, this stood out to me."
+REV000619,CUST00034,2025-10-27,Website Review,Bedroom Decor,Product Quality,Negative,2,Yes,"The item looks good online, but in person it feels cheap. This affected my overall experience with the brand."
+REV000620,CUST00177,2025-08-16,Website Review,Kitchen Storage,Damaged on Arrival,Negative,1,Yes,My kitchen storage item arrived damaged. I bought it through the website review channel.
+REV000621,CUST00271,2025-09-28,Website Review,Bedroom Decor,Shipping Delay,Negative,2,Yes,My bedroom decor order arrived much later than expected. I bought it through the website review channel.
+REV000622,CUST00145,2025-03-13,Website Review,Kitchen Storage,Damaged on Arrival,Negative,3,Yes,The kitchen storage product looked scratched right out of the box. I would probably mention this in a future review.
+REV000623,CUST00232,2025-03-02,Marketplace Review,Living Room Decor,Customer Support Response,Negative,2,Yes,"Customer support took too long to respond. As a loyal customer, this stood out to me."
+REV000624,CUST00095,2025-06-25,Website Review,Bedroom Decor,Loved Sustainability,Positive,5,Yes,I like that the product feels aligned with environmentally conscious values. I hope this gets improved soon.
+REV000625,CUST00278,2025-10-04,Marketplace Review,Kitchen Storage,Price Concern,Neutral,3,Yes,"I expected a better value for what I paid. As a loyal customer, this stood out to me."
+REV000626,CUST00363,2025-05-09,Marketplace Review,Living Room Decor,Damaged on Arrival,Negative,1,Yes,I received my order with visible damage on the item.
+REV000627,CUST00412,2025-05-03,Website Review,Bedroom Decor,Packaging Waste,Negative,2,Yes,The packaging did not match the eco-friendly promise. I bought it through the website review channel.
+REV000628,CUST00411,2025-02-10,Website Review,Sustainable Accessories,Wrong Item Received,Negative,2,Yes,My order included a different item than the one shown online. This affected my overall experience with the brand.
+REV000629,CUST00332,2025-06-18,Website Review,Living Room Decor,Shipping Delay,Negative,1,Yes,My living room decor order arrived much later than expected.
+REV000630,CUST00304,2025-04-25,Website Review,Cleaning Tools,Price Concern,Neutral,3,Yes,"I like the concept, but the price feels a little high. As a repeat customer, this stood out to me."
+REV000631,CUST00324,2025-08-19,Marketplace Review,Cleaning Tools,Customer Support Response,Negative,2,No,It took multiple messages before my issue was addressed.
+REV000632,CUST00493,2025-01-22,Website Review,Kitchen Storage,Damaged on Arrival,Negative,3,Yes,"The product was broken when I opened the package. As a at-risk customer, this stood out to me."
+REV000633,CUST00232,2025-08-21,Website Review,Kitchen Storage,Product Quality,Negative,1,No,"The design is nice, but the quality of the kitchen storage item feels lower than expected. I would probably mention this in a future review."
+REV000634,CUST00430,2025-05-05,Website Review,Living Room Decor,Website Usability,Negative,2,Yes,"It was hard to find product details on the website. As a new customer, this stood out to me."
+REV000635,CUST00068,2025-07-25,Marketplace Review,Living Room Decor,Missing Parts,Negative,1,Yes,My living room decor item was missing parts needed for assembly. I hope this gets improved soon.
+REV000636,CUST00413,2025-04-11,Marketplace Review,Kitchen Storage,Product Quality,Negative,3,Yes,I expected better material quality from this kitchen storage item. I bought it through the marketplace review channel.
+REV000637,CUST00157,2025-07-30,Website Review,Sustainable Accessories,Customer Support Response,Negative,2,Yes,It took multiple messages before my issue was addressed.
+REV000638,CUST00195,2025-05-21,Website Review,Kitchen Storage,Sizing/Dimensions Mismatch,Negative,1,Yes,"The product did not match the size information I thought I saw online. As a new customer, this stood out to me."
+REV000639,CUST00288,2025-12-21,Website Review,Bedroom Decor,Sizing/Dimensions Mismatch,Negative,3,Yes,"The dimensions were not clear enough before purchase. As a loyal customer, this stood out to me."
+REV000640,CUST00188,2025-03-09,Website Review,Sustainable Accessories,Sizing/Dimensions Mismatch,Negative,2,Yes,
+REV000641,CUST00394,2025-12-21,Marketplace Review,Cleaning Tools,Customer Support Response,Negative,1,No,I contacted support but did not get a helpful answer quickly.
+REV000642,CUST00099,2025-02-22,Website Review,Bedroom Decor,Website Usability,Neutral,3,Yes,The product dimensions were not easy to locate on the product page.
+REV000643,CUST00189,2025-05-31,Website Review,Kitchen Storage,Damaged on Arrival,Negative,3,Yes,My kitchen storage item arrived damaged.
+REV000644,CUST00317,2025-01-18,Website Review,Bedroom Decor,Damaged on Arrival,Negative,2,Yes,I received my order with visible damage on the item. This affected my overall experience with the brand.
+REV000645,CUST00309,2025-08-13,Website Review,Cleaning Tools,Loved Sustainability,Positive,5,Yes,The sustainability aspect made me choose BrightNest. I bought it through the website review channel.
+REV000646,CUST00172,2025-12-24,Marketplace Review,Kitchen Storage,Damaged on Arrival,Negative,1,Yes,The kitchen storage product looked scratched right out of the box. I hope this gets improved soon.
+REV000647,CUST00090,2025-12-25,Marketplace Review,Living Room Decor,Product Quality,Negative,1,Yes,I expected better material quality from this living room decor item. I would probably mention this in a future review.
+REV000648,CUST00297,2025-03-23,Website Review,Cleaning Tools,Website Usability,Negative,3,Yes,I had trouble navigating the site while shopping for cleaning tools. This affected my overall experience with the brand.
+REV000649,CUST00057,2025-03-24,Website Review,Living Room Decor,Damaged on Arrival,Negative,2,No,The product was broken when I opened the package. I would probably mention this in a future review.
+REV000650,CUST00295,2025-07-17,Marketplace Review,Kitchen Storage,Packaging Waste,Negative,2,Yes,I wish the packaging used less plastic. I would probably mention this in a future review.
+REV000651,CUST00322,2025-08-15,Website Review,Kitchen Storage,Customer Support Response,Negative,1,Yes,Customer support took too long to respond.
+REV000652,CUST00233,2025-12-23,Website Review,Living Room Decor,Shipping Delay,Negative,3,No,My package for the living room decor items came several days late. I would probably mention this in a future review.
+REV000653,CUST00202,2025-02-28,Website Review,Bathroom Essentials,Loved Sustainability,Positive,5,Yes,I like that the product feels aligned with environmentally conscious values. I hope this gets improved soon.
+REV000654,CUST00163,2025-01-24,Website Review,Cleaning Tools,Customer Support Response,Negative,2,Yes,Customer support took too long to respond.
+REV000655,CUST00457,2025-12-27,Marketplace Review,Kitchen Storage,Damaged on Arrival,Negative,2,Yes,"My kitchen storage item arrived damaged. As a loyal customer, this stood out to me."
+REV000656,CUST00061,2025-09-19,Marketplace Review,Kitchen Storage,Price Concern,Negative,4,Yes,The item seems overpriced compared with similar options. I hope this gets improved soon.
+REV000657,CUST00066,2025-10-14,Website Review,Bedroom Decor,Sizing/Dimensions Mismatch,Negative,1,Yes,The dimensions were not clear enough before purchase. I bought it through the website review channel.
+REV000658,CUST00345,2025-11-29,Marketplace Review,Cleaning Tools,Loved Sustainability,Positive,4,Yes,I like that the product feels aligned with environmentally conscious values. I hope this gets improved soon.
+REV000659,CUST00238,2025-06-02,Website Review,Bedroom Decor,Damaged on Arrival,Negative,1,Yes,I received my order with visible damage on the item. This affected my overall experience with the brand.
+REV000660,CUST00219,2025-07-14,Website Review,Living Room Decor,Customer Support Response,Negative,2,Yes,It took multiple messages before my issue was addressed. I hope this gets improved soon.
+REV000661,CUST00273,2025-06-06,Website Review,Sustainable Accessories,Shipping Delay,Negative,2,Yes,My package for the sustainable accessories items came several days late. This affected my overall experience with the brand.
+REV000662,CUST00061,2025-12-26,Website Review,Sustainable Accessories,Packaging Waste,Negative,2,Yes,"The item was fine, but there was too much packaging waste. This affected my overall experience with the brand."
+REV000663,CUST00394,2025-03-29,Website Review,Bedroom Decor,Damaged on Arrival,Negative,1,No,I received my order with visible damage on the item.
+REV000664,CUST00325,2025-02-05,Website Review,Living Room Decor,Loved Design,Positive,5,Yes,The product fits perfectly with my home aesthetic. I would probably mention this in a future review.
+REV000665,CUST00498,2025-02-13,Marketplace Review,Bathroom Essentials,Wrong Item Received,Negative,3,Yes,The product delivered did not match what I purchased. I hope this gets improved soon.
+REV000666,CUST00121,2025-10-14,Website Review,Cleaning Tools,Website Usability,Negative,3,Yes,It was hard to find product details on the website. This affected my overall experience with the brand.
+REV000667,CUST00419,2025-05-03,Website Review,Kitchen Storage,Sizing/Dimensions Mismatch,Negative,1,Yes,The dimensions were not clear enough before purchase.
+REV000668,CUST00309,2025-04-29,Website Review,Kitchen Storage,Shipping Delay,Negative,3,Yes,My kitchen storage order arrived much later than expected.
+REV000669,CUST00472,2025-09-21,Website Review,Living Room Decor,Missing Parts,Negative,1,Yes,"The package did not include all components. As a new customer, this stood out to me."
+REV000670,CUST00298,2025-10-20,Marketplace Review,Bedroom Decor,Missing Parts,Negative,2,Yes,My bedroom decor item was missing parts needed for assembly. I hope this gets improved soon.
+REV000671,CUST00485,2025-12-05,Website Review,Cleaning Tools,Customer Support Response,Negative,2,Yes,"The support team was polite, but the response time was slow."
+REV000672,CUST00388,2025-07-03,Marketplace Review,Living Room Decor,Sizing/Dimensions Mismatch,Negative,2,Yes,The item dimensions were smaller than I expected from the listing.
+REV000673,CUST00496,2025-04-27,Marketplace Review,Sustainable Accessories,Loved Sustainability,Positive,4,Yes,I appreciate the sustainable materials and mission behind the brand. I hope this gets improved soon.
+REV000674,CUST00111,2025-08-29,Marketplace Review,Kitchen Storage,Wrong Item Received,Negative,1,Yes,My order included a different item than the one shown online. I would probably mention this in a future review.
+REV000675,CUST00424,2025-10-06,Website Review,Bedroom Decor,Price Concern,Negative,2,Yes,"The product is nice, though I am not sure it is worth the price. I bought it through the website review channel."
+REV000676,CUST00275,2025-12-17,Website Review,Bedroom Decor,Wrong Item Received,Negative,2,Yes,I got the wrong version of the product.
+REV000677,CUST00414,2025-09-06,Marketplace Review,Cleaning Tools,Wrong Item Received,Negative,3,Yes,The product delivered did not match what I purchased. I hope this gets improved soon.
+REV000678,CUST00262,2025-11-28,Marketplace Review,Living Room Decor,Shipping Delay,Negative,3,No,The delivery for my living room decor purchase took too long. This affected my overall experience with the brand.
+REV000679,CUST00400,2025-09-27,Marketplace Review,Sustainable Accessories,Customer Support Response,Negative,3,Yes,"I contacted support but did not get a helpful answer quickly. As a new customer, this stood out to me."
+REV000680,CUST00357,2025-06-03,Website Review,Sustainable Accessories,Customer Support Response,Negative,2,Yes,Customer support took too long to respond. I hope this gets improved soon.
+REV000681,CUST00409,2025-11-10,Marketplace Review,Bathroom Essentials,Damaged on Arrival,Negative,1,Yes,The bathroom essentials product looked scratched right out of the box. I bought it through the marketplace review channel.
+REV000682,CUST00195,2025-04-13,Website Review,Kitchen Storage,Sizing/Dimensions Mismatch,Negative,2,Yes,The item dimensions were smaller than I expected from the listing.
+REV000683,CUST00025,2025-02-04,Website Review,Living Room Decor,Sizing/Dimensions Mismatch,Negative,2,Yes,The item dimensions were smaller than I expected from the listing. I would probably mention this in a future review.
+REV000684,CUST00275,2025-06-23,Website Review,Sustainable Accessories,Damaged on Arrival,Negative,2,Yes,The product was broken when I opened the package. I would probably mention this in a future review.
+REV000685,CUST00399,2025-09-12,Website Review,Sustainable Accessories,Product Quality,Negative,2,Yes,"The design is nice, but the quality of the sustainable accessories item feels lower than expected. As a new customer, this stood out to me."
+REV000686,CUST00357,2025-09-24,Website Review,Bedroom Decor,Packaging Waste,Negative,2,No,The packaging did not match the eco-friendly promise. I would probably mention this in a future review.
+REV000687,CUST00222,2025-04-14,Website Review,Sustainable Accessories,Customer Support Response,Negative,1,Yes,I contacted support but did not get a helpful answer quickly. I hope this gets improved soon.
+REV000688,CUST00043,2025-03-15,Marketplace Review,Sustainable Accessories,Loved Design,Positive,4,Yes,I am very happy with how this product looks in my space.
+REV000689,CUST00188,2025-04-24,Website Review,Living Room Decor,Price Concern,Negative,2,Yes,"I like the concept, but the price feels a little high. I hope this gets improved soon."
+REV000690,CUST00151,2025-09-26,Marketplace Review,Cleaning Tools,Website Usability,Negative,2,Yes,The product dimensions were not easy to locate on the product page.
+REV000691,CUST00244,2025-04-19,Website Review,Bathroom Essentials,Loved Design,Positive,5,Yes,I am very happy with how this product looks in my space. This affected my overall experience with the brand.
+REV000692,CUST00423,2025-02-11,Marketplace Review,Bedroom Decor,Customer Support Response,Negative,1,Yes,I contacted support but did not get a helpful answer quickly. I bought it through the marketplace review channel.
+REV000693,CUST00395,2025-02-11,Website Review,Cleaning Tools,Customer Support Response,Negative,3,Yes,"The support team was polite, but the response time was slow. This affected my overall experience with the brand."
+REV000694,CUST00341,2025-02-04,Marketplace Review,Bedroom Decor,Sizing/Dimensions Mismatch,Negative,1,Yes,The product did not match the size information I thought I saw online. I hope this gets improved soon.
+REV000695,CUST00087,2025-01-03,Website Review,Bedroom Decor,Missing Parts,Negative,2,Yes,The product arrived incomplete. I hope this gets improved soon.
+REV000696,CUST00389,2025-01-25,Website Review,Bedroom Decor,Website Usability,Neutral,3,Yes,The website checkout experience was confusing. I would probably mention this in a future review.
+REV000697,CUST00205,2025-12-21,Website Review,Sustainable Accessories,Missing Parts,Negative,2,Yes,My sustainable accessories item was missing parts needed for assembly. This affected my overall experience with the brand.
+REV000698,CUST00244,2025-01-09,Website Review,Kitchen Storage,Wrong Item Received,Negative,3,Yes,My order included a different item than the one shown online. I would probably mention this in a future review.
+REV000699,CUST00489,2025-05-10,Website Review,Kitchen Storage,Product Quality,Negative,1,Yes,The product does not feel durable enough for the price.
+REV000700,CUST00473,2025-04-12,Website Review,Kitchen Storage,Sizing/Dimensions Mismatch,Negative,3,Yes,The item dimensions were smaller than I expected from the listing. I hope this gets improved soon.
+REV000701,CUST00471,2025-12-29,Website Review,Bedroom Decor,Product Quality,Negative,2,No,"The item looks good online, but in person it feels cheap. I bought it through the website review channel."
+REV000702,CUST00148,2025-12-30,Website Review,Bedroom Decor,Product Quality,Negative,3,Yes,I expected better material quality from this bedroom decor item. I hope this gets improved soon.
+REV000703,CUST00149,2025-09-26,Website Review,Sustainable Accessories,Missing Parts,Negative,1,Yes,The package did not include all components.
+REV000704,CUST00101,2025-10-09,Marketplace Review,Sustainable Accessories,Customer Support Response,Negative,2,Yes,Customer support took too long to respond. I would probably mention this in a future review.
+REV000705,CUST00227,2025-12-28,Website Review,Living Room Decor,Shipping Delay,Negative,1,Yes,"My living room decor order arrived much later than expected. As a repeat customer, this stood out to me."
+REV000706,CUST00213,2025-11-02,Marketplace Review,Living Room Decor,Product Quality,Negative,2,Yes,I expected better material quality from this living room decor item. I hope this gets improved soon.
+REV000707,CUST00162,2025-05-09,Website Review,Kitchen Storage,Shipping Delay,Negative,1,Yes,"I like the product, but shipping was delayed and I was not updated."
+REV000708,CUST00204,2025-05-28,Website Review,Living Room Decor,Website Usability,Negative,3,Yes,The website checkout experience was confusing. This affected my overall experience with the brand.
+REV000709,CUST00130,2025-09-11,Marketplace Review,Bathroom Essentials,Shipping Delay,Negative,1,Yes,"I like the product, but shipping was delayed and I was not updated. As a at-risk customer, this stood out to me."
+REV000710,CUST00289,2025-09-09,Marketplace Review,Bathroom Essentials,Product Quality,Negative,1,No,The product does not feel durable enough for the price. I bought it through the marketplace review channel.
+REV000711,CUST00211,2025-01-07,Marketplace Review,Living Room Decor,Product Quality,Negative,2,Yes,"The design is nice, but the quality of the living room decor item feels lower than expected. I would probably mention this in a future review."
+REV000712,CUST00492,2025-11-12,Marketplace Review,Cleaning Tools,Customer Support Response,Negative,1,Yes,"The support team was polite, but the response time was slow. This affected my overall experience with the brand."
+REV000713,CUST00064,2025-01-04,Website Review,Kitchen Storage,Packaging Waste,Negative,1,Yes,I wish the packaging used less plastic. I would probably mention this in a future review.
+REV000714,CUST00475,2025-02-21,Website Review,Kitchen Storage,Shipping Delay,Negative,1,No,The delivery for my kitchen storage purchase took too long. I would probably mention this in a future review.
+REV000715,CUST00359,2025-05-14,Marketplace Review,Bathroom Essentials,Wrong Item Received,Negative,2,Yes,I received the wrong item in my order. This affected my overall experience with the brand.
+REV000716,CUST00408,2025-02-06,Marketplace Review,Cleaning Tools,Product Quality,Negative,3,No,"The design is nice, but the quality of the cleaning tools item feels lower than expected. This affected my overall experience with the brand."
+REV000717,CUST00110,2025-05-23,Marketplace Review,Living Room Decor,Customer Support Response,Negative,1,Yes,It took multiple messages before my issue was addressed. This affected my overall experience with the brand.
+REV000718,CUST00177,2025-04-14,Website Review,Sustainable Accessories,Wrong Item Received,Negative,1,Yes,"I received the wrong item in my order. As a new customer, this stood out to me."
+REV000719,CUST00458,2025-10-03,Marketplace Review,Kitchen Storage,Price Concern,Neutral,2,Yes,"I like the concept, but the price feels a little high."
+REV000720,CUST00487,2025-09-12,Website Review,Living Room Decor,Website Usability,Negative,2,Yes,I had trouble navigating the site while shopping for living room decor. This affected my overall experience with the brand.
+REV000721,CUST00341,2025-08-17,Website Review,Bedroom Decor,Product Quality,Negative,1,Yes,"The design is nice, but the quality of the bedroom decor item feels lower than expected. This affected my overall experience with the brand."
+REV000722,CUST00041,2025-01-20,Website Review,Cleaning Tools,Loved Design,Positive,5,Yes,The design feels modern and thoughtful.
+REV000723,CUST00019,2025-04-16,Website Review,Kitchen Storage,Loved Sustainability,Positive,4,No,"I appreciate the sustainable materials and mission behind the brand. As a repeat customer, this stood out to me."
+REV000724,CUST00143,2025-07-26,Marketplace Review,Bathroom Essentials,Damaged on Arrival,Negative,2,Yes,The product was broken when I opened the package. This affected my overall experience with the brand.
+REV000725,CUST00150,2025-01-13,Website Review,Bathroom Essentials,Website Usability,Negative,2,Yes,The website checkout experience was confusing. I bought it through the website review channel.
+REV000726,CUST00232,2025-05-17,Website Review,Kitchen Storage,Product Quality,Negative,2,Yes,The product does not feel durable enough for the price. I would probably mention this in a future review.
+REV000727,CUST00106,2025-03-23,Website Review,Kitchen Storage,Damaged on Arrival,Negative,2,No,The product was broken when I opened the package. This affected my overall experience with the brand.
+REV000728,CUST00322,2025-08-19,Marketplace Review,Kitchen Storage,Price Concern,Negative,3,Yes,"The product is nice, though I am not sure it is worth the price."
+REV000729,CUST00443,2025-04-29,Website Review,Kitchen Storage,Damaged on Arrival,Negative,1,Yes,The product was broken when I opened the package. I would probably mention this in a future review.
+REV000730,CUST00395,2025-11-19,Website Review,Cleaning Tools,Loved Design,Positive,5,Yes,The product fits perfectly with my home aesthetic. This affected my overall experience with the brand.
+REV000731,CUST00101,2025-03-01,Marketplace Review,Bedroom Decor,Product Quality,Negative,2,Yes,I expected better material quality from this bedroom decor item. I bought it through the marketplace review channel.
+REV000732,CUST00351,2025-06-16,Website Review,Bathroom Essentials,Wrong Item Received,Negative,2,Yes,The product delivered did not match what I purchased. I hope this gets improved soon.
+REV000733,CUST00486,2025-07-30,Marketplace Review,Kitchen Storage,Wrong Item Received,Negative,3,Yes,The product delivered did not match what I purchased. I hope this gets improved soon.
+REV000734,CUST00063,2025-08-16,Marketplace Review,Bedroom Decor,Missing Parts,Negative,1,Yes,I could not fully use the item because pieces were missing. I hope this gets improved soon.
+REV000735,CUST00111,2025-06-02,Website Review,Kitchen Storage,Sizing/Dimensions Mismatch,Negative,2,No,The storage item looked larger in the photos than in real life.
+REV000736,CUST00089,2025-05-15,Marketplace Review,Living Room Decor,Customer Support Response,Negative,2,Yes,I contacted support but did not get a helpful answer quickly.
+REV000737,CUST00148,2025-08-13,Marketplace Review,Kitchen Storage,Packaging Waste,Negative,2,No,I wish the packaging used less plastic.
+REV000738,CUST00070,2025-09-28,Website Review,Living Room Decor,Customer Support Response,Negative,2,Yes,It took multiple messages before my issue was addressed. I bought it through the website review channel.
+REV000739,CUST00044,2025-01-12,Marketplace Review,Bathroom Essentials,Website Usability,Negative,2,Yes,The product dimensions were not easy to locate on the product page.
+REV000740,CUST00380,2025-01-22,Website Review,Bathroom Essentials,Loved Design,Positive,5,Yes,I love the look and design of this bathroom essentials item. I would probably mention this in a future review.
+REV000741,CUST00401,2025-03-20,Website Review,Living Room Decor,Customer Support Response,Negative,1,Yes,It took multiple messages before my issue was addressed. I hope this gets improved soon.
+REV000742,CUST00432,2025-05-27,Website Review,Cleaning Tools,Damaged on Arrival,Negative,1,Yes,The product was broken when I opened the package. I hope this gets improved soon.
+REV000743,CUST00131,2025-01-21,Website Review,Cleaning Tools,Product Quality,Negative,3,Yes,"The item looks good online, but in person it feels cheap. As a repeat customer, this stood out to me."
+REV000744,CUST00254,2025-03-02,Website Review,Bedroom Decor,Price Concern,Negative,3,Yes,I expected a better value for what I paid. I bought it through the website review channel.
+REV000745,CUST00342,2025-08-21,Website Review,Bedroom Decor,Price Concern,Neutral,4,Yes,"The product is nice, though I am not sure it is worth the price. This affected my overall experience with the brand."
+REV000746,CUST00086,2025-06-06,Website Review,Bedroom Decor,Shipping Delay,Negative,1,No,"The delivery for my bedroom decor purchase took too long. As a new customer, this stood out to me."
+REV000747,CUST00024,2025-12-23,Website Review,Bedroom Decor,Loved Design,Positive,5,No,I am very happy with how this product looks in my space. I bought it through the website review channel.
+REV000748,CUST00306,2025-05-25,Website Review,Kitchen Storage,Sizing/Dimensions Mismatch,Negative,2,Yes,The dimensions were not clear enough before purchase. I would probably mention this in a future review.
+REV000749,CUST00129,2025-12-25,Marketplace Review,Kitchen Storage,Damaged on Arrival,Negative,3,Yes,"The kitchen storage product looked scratched right out of the box. As a new customer, this stood out to me."
+REV000750,CUST00151,2025-09-03,Marketplace Review,Kitchen Storage,Product Quality,Negative,1,Yes,I expected better material quality from this kitchen storage item. I bought it through the marketplace review channel.
+REV000751,CUST00155,2025-12-28,Marketplace Review,Bedroom Decor,Product Quality,Negative,1,Yes,"I expected better material quality from this bedroom decor item. As a new customer, this stood out to me."
+REV000752,CUST00223,2025-02-26,Website Review,Living Room Decor,Product Quality,Negative,2,No,"The design is nice, but the quality of the living room decor item feels lower than expected. I hope this gets improved soon."
+REV000753,CUST00225,2025-05-28,Marketplace Review,Bedroom Decor,Customer Support Response,Negative,2,Yes,It took multiple messages before my issue was addressed. I bought it through the marketplace review channel.
+REV000754,CUST00478,2025-10-17,Website Review,Bedroom Decor,Missing Parts,Negative,1,Yes,"I could not fully use the item because pieces were missing. As a at-risk customer, this stood out to me."
+REV000755,CUST00421,2025-08-12,Website Review,Bedroom Decor,Sizing/Dimensions Mismatch,Negative,1,Yes,The product did not match the size information I thought I saw online.
+REV000756,CUST00106,2025-09-25,Website Review,Kitchen Storage,Loved Design,Positive,5,No,I am very happy with how this product looks in my space. I hope this gets improved soon.
+REV000757,CUST00022,2025-12-11,Marketplace Review,Living Room Decor,Price Concern,Negative,4,Yes,"I like the concept, but the price feels a little high. I bought it through the marketplace review channel."
+REV000758,CUST00041,2025-04-18,Website Review,Kitchen Storage,Product Quality,Negative,2,Yes,"The design is nice, but the quality of the kitchen storage item feels lower than expected."
+REV000759,CUST00439,2025-09-29,Website Review,Bedroom Decor,Price Concern,Negative,2,Yes,The item seems overpriced compared with similar options. I would probably mention this in a future review.
+REV000760,CUST00265,2025-05-06,Website Review,Bedroom Decor,Loved Design,Positive,5,Yes,The design feels modern and thoughtful. I hope this gets improved soon.
+REV000761,CUST00005,2025-06-06,Website Review,Bedroom Decor,Wrong Item Received,Negative,3,Yes,I received the wrong item in my order. I bought it through the website review channel.
+REV000762,CUST00293,2025-07-24,Website Review,Bathroom Essentials,Product Quality,Negative,2,Yes,
+REV000763,CUST00300,2025-12-24,Website Review,Bathroom Essentials,Missing Parts,Negative,2,Yes,I could not fully use the item because pieces were missing. I would probably mention this in a future review.
+REV000764,CUST00197,2025-01-21,Website Review,Sustainable Accessories,Price Concern,Neutral,2,Yes,"The product is nice, though I am not sure it is worth the price. I bought it through the website review channel."
+REV000765,CUST00241,2025-02-27,Marketplace Review,Cleaning Tools,Shipping Delay,Negative,2,Yes,"I like the product, but shipping was delayed and I was not updated. I would probably mention this in a future review."
+REV000766,CUST00096,2025-09-30,Marketplace Review,Kitchen Storage,Packaging Waste,Negative,2,Yes,The packaging did not match the eco-friendly promise. I hope this gets improved soon.
+REV000767,CUST00204,2025-06-11,Website Review,Kitchen Storage,Customer Support Response,Negative,3,Yes,It took multiple messages before my issue was addressed. This affected my overall experience with the brand.
+REV000768,CUST00171,2025-01-30,Marketplace Review,Living Room Decor,Website Usability,Neutral,3,No,The product dimensions were not easy to locate on the product page. I bought it through the marketplace review channel.
+REV000769,CUST00107,2025-12-31,Website Review,Sustainable Accessories,Loved Design,Positive,5,No,The product fits perfectly with my home aesthetic.
+REV000770,CUST00348,2025-09-25,Website Review,Living Room Decor,Product Quality,Negative,3,Yes,The product does not feel durable enough for the price. I would probably mention this in a future review.
+REV000771,CUST00291,2025-12-06,Marketplace Review,Cleaning Tools,Product Quality,Negative,1,Yes,"The item looks good online, but in person it feels cheap. As a new customer, this stood out to me."
+REV000772,CUST00313,2025-09-24,Website Review,Kitchen Storage,Customer Support Response,Negative,2,Yes,I contacted support but did not get a helpful answer quickly.
+REV000773,CUST00408,2025-04-25,Website Review,Bathroom Essentials,Shipping Delay,Negative,2,Yes,"I like the product, but shipping was delayed and I was not updated. As a repeat customer, this stood out to me."
+REV000774,CUST00080,2025-06-25,Website Review,Bedroom Decor,Packaging Waste,Negative,1,No,I wish the packaging used less plastic.
+REV000775,CUST00063,2025-09-02,Website Review,Living Room Decor,Damaged on Arrival,Negative,2,Yes,I received my order with visible damage on the item.
+REV000776,CUST00442,2025-02-05,Website Review,Living Room Decor,Missing Parts,Negative,1,Yes,I could not fully use the item because pieces were missing. I would probably mention this in a future review.
+REV000777,CUST00207,2025-09-02,Website Review,Cleaning Tools,Loved Sustainability,Positive,5,Yes,I like that the product feels aligned with environmentally conscious values. This affected my overall experience with the brand.
+REV000778,CUST00114,2025-06-01,Marketplace Review,Bedroom Decor,Product Quality,Negative,2,Yes,I expected better material quality from this bedroom decor item. This affected my overall experience with the brand.
+REV000779,CUST00214,2025-07-07,Website Review,Bedroom Decor,Product Quality,Negative,3,No,"The item looks good online, but in person it feels cheap."
+REV000780,CUST00383,2025-12-07,Marketplace Review,Kitchen Storage,Wrong Item Received,Negative,1,Yes,My order included a different item than the one shown online. I bought it through the marketplace review channel.
+REV000781,CUST00225,2025-09-22,Marketplace Review,Sustainable Accessories,Customer Support Response,Negative,2,Yes,"The support team was polite, but the response time was slow. As a repeat customer, this stood out to me."
+REV000782,CUST00359,2025-12-08,Marketplace Review,Bathroom Essentials,Product Quality,Negative,1,Yes,
+REV000783,CUST00189,2025-06-13,Website Review,Sustainable Accessories,Price Concern,Negative,3,No,"I like the concept, but the price feels a little high. As a loyal customer, this stood out to me."
+REV000784,CUST00059,2025-11-21,Website Review,Living Room Decor,Damaged on Arrival,Negative,3,Yes,My living room decor item arrived damaged. I would probably mention this in a future review.
+REV000785,CUST00303,2025-10-20,Website Review,Kitchen Storage,Missing Parts,Negative,2,Yes,My kitchen storage item was missing parts needed for assembly.
+REV000786,CUST00355,2025-11-29,Website Review,Kitchen Storage,Shipping Delay,Negative,2,Yes,"I like the product, but shipping was delayed and I was not updated. I hope this gets improved soon."
+REV000787,CUST00334,2025-12-23,Website Review,Living Room Decor,Shipping Delay,Negative,2,Yes,"I like the product, but shipping was delayed and I was not updated."
+REV000788,CUST00234,2025-09-19,Website Review,Sustainable Accessories,Shipping Delay,Negative,3,Yes,My sustainable accessories order arrived much later than expected. This affected my overall experience with the brand.
+REV000789,CUST00160,2025-06-04,Website Review,Bedroom Decor,Loved Sustainability,Positive,5,Yes,I appreciate the sustainable materials and mission behind the brand.
+REV000790,CUST00320,2025-10-21,Marketplace Review,Living Room Decor,Wrong Item Received,Negative,1,Yes,The product delivered did not match what I purchased.
+REV000791,CUST00428,2025-06-17,Website Review,Kitchen Storage,Loved Sustainability,Positive,5,Yes,I bought this because I value the eco-friendly approach. I bought it through the website review channel.
+REV000792,CUST00319,2025-07-04,Marketplace Review,Sustainable Accessories,Damaged on Arrival,Negative,1,No,My sustainable accessories item arrived damaged. I hope this gets improved soon.
+REV000793,CUST00163,2025-04-09,Website Review,Bedroom Decor,Product Quality,Negative,3,Yes,The product does not feel durable enough for the price. This affected my overall experience with the brand.
+REV000794,CUST00075,2025-02-09,Website Review,Kitchen Storage,Packaging Waste,Negative,1,Yes,"The item was fine, but there was too much packaging waste. As a repeat customer, this stood out to me."
+REV000795,CUST00486,2025-05-13,Website Review,Cleaning Tools,Loved Sustainability,Positive,5,Yes,The sustainability aspect made me choose BrightNest. I hope this gets improved soon.
+REV000796,CUST00187,2025-01-21,Website Review,Sustainable Accessories,Sizing/Dimensions Mismatch,Negative,2,Yes,The product did not match the size information I thought I saw online. I would probably mention this in a future review.
+REV000797,CUST00351,2025-05-17,Website Review,Bedroom Decor,Shipping Delay,Negative,2,No,My package for the bedroom decor items came several days late. I bought it through the website review channel.
+REV000798,CUST00474,2025-10-11,Marketplace Review,Cleaning Tools,Price Concern,Neutral,2,Yes,"The product is nice, though I am not sure it is worth the price. This affected my overall experience with the brand."
+REV000799,CUST00351,2025-11-15,Marketplace Review,Cleaning Tools,Loved Sustainability,Positive,5,Yes,I bought this because I value the eco-friendly approach. This affected my overall experience with the brand.
+REV000800,CUST00343,2025-12-19,Website Review,Sustainable Accessories,Product Quality,Negative,2,No,"The design is nice, but the quality of the sustainable accessories item feels lower than expected. This affected my overall experience with the brand."
+REV000801,CUST00402,2025-03-31,Website Review,Bathroom Essentials,Loved Sustainability,Positive,5,Yes,"I like that the product feels aligned with environmentally conscious values. As a repeat customer, this stood out to me."
+REV000802,CUST00158,2025-10-09,Marketplace Review,Bathroom Essentials,Customer Support Response,Negative,2,Yes,Customer support took too long to respond. I bought it through the marketplace review channel.
+REV000803,CUST00087,2025-02-02,Marketplace Review,Kitchen Storage,Website Usability,Neutral,3,Yes,The product dimensions were not easy to locate on the product page. I would probably mention this in a future review.
+REV000804,CUST00416,2025-01-30,Website Review,Sustainable Accessories,Missing Parts,Negative,2,No,The product arrived incomplete.
+REV000805,CUST00118,2025-01-30,Marketplace Review,Kitchen Storage,Wrong Item Received,Negative,3,No,I received the wrong item in my order. I hope this gets improved soon.
+REV000806,CUST00425,2025-09-01,Website Review,Living Room Decor,Product Quality,Negative,2,Yes,I expected better material quality from this living room decor item. I bought it through the website review channel.
+REV000807,CUST00422,2025-05-01,Marketplace Review,Living Room Decor,Shipping Delay,Negative,2,Yes,My package for the living room decor items came several days late. This affected my overall experience with the brand.
+REV000808,CUST00357,2025-05-08,Website Review,Sustainable Accessories,Customer Support Response,Negative,2,Yes,Customer support took too long to respond. I hope this gets improved soon.
+REV000809,CUST00084,2025-07-24,Website Review,Sustainable Accessories,Missing Parts,Negative,2,Yes,My sustainable accessories item was missing parts needed for assembly. This affected my overall experience with the brand.
+REV000810,CUST00226,2025-12-01,Website Review,Bedroom Decor,Packaging Waste,Negative,3,Yes,The packaging did not match the eco-friendly promise. This affected my overall experience with the brand.
+REV000811,CUST00103,2025-07-25,Website Review,Living Room Decor,Shipping Delay,Negative,1,Yes,My living room decor order arrived much later than expected. I bought it through the website review channel.
+REV000812,CUST00422,2025-11-02,Website Review,Bedroom Decor,Customer Support Response,Negative,2,No,"The support team was polite, but the response time was slow. As a repeat customer, this stood out to me."
+REV000813,CUST00026,2025-06-06,Website Review,Bedroom Decor,Product Quality,Negative,3,Yes,I expected better material quality from this bedroom decor item.
+REV000814,CUST00077,2025-07-28,Website Review,Kitchen Storage,Shipping Delay,Negative,1,Yes,"My package for the kitchen storage items came several days late. As a new customer, this stood out to me."
+REV000815,CUST00222,2025-02-06,Website Review,Bedroom Decor,Price Concern,Negative,2,Yes,The item seems overpriced compared with similar options. This affected my overall experience with the brand.
+REV000816,CUST00344,2025-02-09,Website Review,Cleaning Tools,Shipping Delay,Negative,2,Yes,My cleaning tools order arrived much later than expected. I hope this gets improved soon.
+REV000817,CUST00225,2025-08-04,Marketplace Review,Cleaning Tools,Loved Sustainability,Positive,5,Yes,"I like that the product feels aligned with environmentally conscious values. As a repeat customer, this stood out to me."
+REV000818,CUST00350,2025-08-19,Website Review,Kitchen Storage,Wrong Item Received,Negative,2,Yes,I received the wrong item in my order. I hope this gets improved soon.
+REV000819,CUST00051,2025-06-24,Website Review,Sustainable Accessories,Damaged on Arrival,Negative,2,No,My sustainable accessories item arrived damaged. I would probably mention this in a future review.
+REV000820,CUST00114,2025-08-07,Website Review,Bathroom Essentials,Damaged on Arrival,Negative,3,Yes,My bathroom essentials item arrived damaged. I hope this gets improved soon.
+REV000821,CUST00208,2025-07-31,Website Review,Living Room Decor,Website Usability,Neutral,2,No,The website checkout experience was confusing. I bought it through the website review channel.
+REV000822,CUST00323,2025-06-30,Website Review,Sustainable Accessories,Customer Support Response,Negative,1,Yes,I contacted support but did not get a helpful answer quickly. I hope this gets improved soon.
+REV000823,CUST00403,2025-07-30,Website Review,Bathroom Essentials,Website Usability,Neutral,4,Yes,"The product dimensions were not easy to locate on the product page. As a repeat customer, this stood out to me."
+REV000824,CUST00119,2025-12-10,Website Review,Sustainable Accessories,Wrong Item Received,Negative,1,Yes,The product delivered did not match what I purchased. I bought it through the website review channel.
+REV000825,CUST00493,2025-11-10,Marketplace Review,Cleaning Tools,Price Concern,Neutral,4,No,I expected a better value for what I paid. I bought it through the marketplace review channel.
+REV000826,CUST00447,2025-04-21,Marketplace Review,Kitchen Storage,Customer Support Response,Negative,2,Yes,I contacted support but did not get a helpful answer quickly. I would probably mention this in a future review.
+REV000827,CUST00443,2025-02-17,Website Review,Bathroom Essentials,Damaged on Arrival,Negative,1,No,"The product was broken when I opened the package. As a repeat customer, this stood out to me."
+REV000828,CUST00472,2025-08-02,Website Review,Kitchen Storage,Damaged on Arrival,Negative,1,Yes,The product was broken when I opened the package.
+REV000829,CUST00471,2025-01-22,Marketplace Review,Kitchen Storage,Product Quality,Negative,1,Yes,The product does not feel durable enough for the price. I would probably mention this in a future review.
+REV000830,CUST00377,2025-06-22,Website Review,Living Room Decor,Missing Parts,Negative,2,Yes,The package did not include all components. This affected my overall experience with the brand.
+REV000831,CUST00096,2025-06-06,Website Review,Kitchen Storage,Customer Support Response,Negative,3,Yes,"The support team was polite, but the response time was slow."
+REV000832,CUST00401,2025-12-30,Website Review,Kitchen Storage,Product Quality,Negative,1,No,"The item looks good online, but in person it feels cheap. This affected my overall experience with the brand."
+REV000833,CUST00447,2025-02-04,Marketplace Review,Kitchen Storage,Price Concern,Negative,3,No,"The product is nice, though I am not sure it is worth the price."
+REV000834,CUST00457,2025-06-09,Website Review,Kitchen Storage,Sizing/Dimensions Mismatch,Negative,2,Yes,The item dimensions were smaller than I expected from the listing. I bought it through the website review channel.
+REV000835,CUST00192,2025-10-05,Website Review,Bedroom Decor,Wrong Item Received,Negative,2,No,I got the wrong version of the product. I would probably mention this in a future review.
+REV000836,CUST00152,2025-03-05,Marketplace Review,Sustainable Accessories,Missing Parts,Negative,2,Yes,"The product arrived incomplete. As a repeat customer, this stood out to me."
+REV000837,CUST00149,2025-01-10,Website Review,Bedroom Decor,Product Quality,Negative,2,No,"The item looks good online, but in person it feels cheap. This affected my overall experience with the brand."
+REV000838,CUST00177,2025-11-17,Website Review,Kitchen Storage,Website Usability,Neutral,2,Yes,"I had trouble navigating the site while shopping for kitchen storage. As a new customer, this stood out to me."
+REV000839,CUST00392,2025-11-16,Marketplace Review,Bathroom Essentials,Shipping Delay,Negative,3,Yes,My bathroom essentials order arrived much later than expected. This affected my overall experience with the brand.
+REV000840,CUST00179,2025-12-25,Website Review,Bedroom Decor,Product Quality,Negative,1,Yes,"The item looks good online, but in person it feels cheap. I hope this gets improved soon."
+REV000841,CUST00155,2025-12-25,Marketplace Review,Living Room Decor,Price Concern,Negative,3,Yes,"I like the concept, but the price feels a little high."
+REV000842,CUST00178,2025-10-11,Website Review,Cleaning Tools,Product Quality,Negative,2,No,"The design is nice, but the quality of the cleaning tools item feels lower than expected."
+REV000843,CUST00473,2025-12-19,Website Review,Bedroom Decor,Shipping Delay,Negative,2,Yes,"I like the product, but shipping was delayed and I was not updated. I hope this gets improved soon."
+REV000844,CUST00341,2025-11-25,Website Review,Bedroom Decor,Damaged on Arrival,Negative,1,Yes,"My bedroom decor item arrived damaged. As a loyal customer, this stood out to me."
+REV000845,CUST00433,2025-02-23,Website Review,Kitchen Storage,Wrong Item Received,Negative,1,Yes,My order included a different item than the one shown online. I would probably mention this in a future review.
+REV000846,CUST00148,2025-12-20,Website Review,Bathroom Essentials,Sizing/Dimensions Mismatch,Negative,1,Yes,The product did not match the size information I thought I saw online. I hope this gets improved soon.
+REV000847,CUST00439,2025-01-24,Website Review,Bathroom Essentials,Product Quality,Negative,1,Yes,I expected better material quality from this bathroom essentials item.
+REV000848,CUST00379,2025-06-13,Marketplace Review,Living Room Decor,Product Quality,Negative,2,Yes,"The design is nice, but the quality of the living room decor item feels lower than expected."
+REV000849,CUST00456,2025-02-13,Website Review,Bathroom Essentials,Product Quality,Negative,1,Yes,
+REV000850,CUST00311,2025-01-16,Website Review,Living Room Decor,Missing Parts,Negative,3,Yes,My living room decor item was missing parts needed for assembly. I would probably mention this in a future review.
+REV000851,CUST00299,2025-10-31,Website Review,Living Room Decor,Customer Support Response,Negative,3,Yes,I contacted support but did not get a helpful answer quickly. I hope this gets improved soon.
+REV000852,CUST00455,2025-09-26,Marketplace Review,Bathroom Essentials,Website Usability,Negative,2,Yes,The website checkout experience was confusing. I hope this gets improved soon.
+REV000853,CUST00359,2025-09-14,Marketplace Review,Bathroom Essentials,Sizing/Dimensions Mismatch,Negative,2,Yes,The dimensions were not clear enough before purchase. I hope this gets improved soon.
+REV000854,CUST00085,2025-11-18,Website Review,Bathroom Essentials,Website Usability,Neutral,2,Yes,It was hard to find product details on the website. This affected my overall experience with the brand.
+REV000855,CUST00229,2025-10-21,Website Review,Living Room Decor,Product Quality,Negative,2,Yes,The product does not feel durable enough for the price. This affected my overall experience with the brand.
+REV000856,CUST00239,2025-11-16,Website Review,Bedroom Decor,Website Usability,Negative,3,Yes,The website checkout experience was confusing. I hope this gets improved soon.
+REV000857,CUST00071,2025-03-23,Website Review,Bathroom Essentials,Customer Support Response,Negative,1,Yes,"The support team was polite, but the response time was slow. This affected my overall experience with the brand."
+REV000858,CUST00472,2025-06-01,Website Review,Sustainable Accessories,Product Quality,Negative,1,Yes,"The item looks good online, but in person it feels cheap. As a new customer, this stood out to me."
+REV000859,CUST00414,2025-06-20,Marketplace Review,Bedroom Decor,Missing Parts,Negative,2,Yes,My bedroom decor item was missing parts needed for assembly. This affected my overall experience with the brand.
+REV000860,CUST00106,2025-05-05,Website Review,Kitchen Storage,Sizing/Dimensions Mismatch,Negative,3,Yes,"The item dimensions were smaller than I expected from the listing. As a new customer, this stood out to me."
+REV000861,CUST00494,2025-06-17,Website Review,Cleaning Tools,Packaging Waste,Negative,1,Yes,"For a sustainable brand, the packaging felt excessive. I hope this gets improved soon."
+REV000862,CUST00076,2025-09-19,Website Review,Sustainable Accessories,Product Quality,Negative,2,Yes,"The design is nice, but the quality of the sustainable accessories item feels lower than expected. I hope this gets improved soon."
+REV000863,CUST00456,2025-12-09,Marketplace Review,Cleaning Tools,Price Concern,Negative,2,Yes,"The product is nice, though I am not sure it is worth the price. I would probably mention this in a future review."
+REV000864,CUST00266,2025-07-08,Website Review,Bathroom Essentials,Loved Design,Positive,4,Yes,I am very happy with how this product looks in my space. I bought it through the website review channel.
+REV000865,CUST00436,2025-12-07,Marketplace Review,Cleaning Tools,Customer Support Response,Negative,1,Yes,It took multiple messages before my issue was addressed. I bought it through the marketplace review channel.
+REV000866,CUST00076,2025-02-15,Marketplace Review,Bedroom Decor,Price Concern,Neutral,2,Yes,"I like the concept, but the price feels a little high. I hope this gets improved soon."
+REV000867,CUST00313,2025-05-17,Website Review,Living Room Decor,Loved Sustainability,Positive,5,Yes,I appreciate the sustainable materials and mission behind the brand.
+REV000868,CUST00335,2025-05-14,Marketplace Review,Kitchen Storage,Product Quality,Negative,1,Yes,The product does not feel durable enough for the price. I bought it through the marketplace review channel.
+REV000869,CUST00233,2025-06-17,Marketplace Review,Living Room Decor,Packaging Waste,Negative,2,Yes,"I wish the packaging used less plastic. As a new customer, this stood out to me."
+REV000870,CUST00169,2025-08-21,Website Review,Bathroom Essentials,Product Quality,Negative,1,Yes,"The design is nice, but the quality of the bathroom essentials item feels lower than expected. As a repeat customer, this stood out to me."
+REV000871,CUST00193,2025-05-03,Website Review,Kitchen Storage,Shipping Delay,Negative,3,Yes,My kitchen storage order arrived much later than expected. I hope this gets improved soon.
+REV000872,CUST00065,2025-02-23,Marketplace Review,Bathroom Essentials,Packaging Waste,Negative,2,Yes,"The item was fine, but there was too much packaging waste. As a repeat customer, this stood out to me."
+REV000873,CUST00272,2025-06-20,Website Review,Kitchen Storage,Shipping Delay,Negative,2,Yes,"I like the product, but shipping was delayed and I was not updated."
+REV000874,CUST00301,2025-12-31,Website Review,Bedroom Decor,Shipping Delay,Negative,3,Yes,"I like the product, but shipping was delayed and I was not updated. As a repeat customer, this stood out to me."
+REV000875,CUST00174,2025-05-14,Website Review,Cleaning Tools,Missing Parts,Negative,2,Yes,My cleaning tools item was missing parts needed for assembly. I would probably mention this in a future review.
+REV000876,CUST00428,2025-05-25,Website Review,Living Room Decor,Customer Support Response,Negative,3,Yes,"The support team was polite, but the response time was slow. As a repeat customer, this stood out to me."
+REV000877,CUST00361,2025-02-07,Website Review,Bedroom Decor,Sizing/Dimensions Mismatch,Negative,2,Yes,The item dimensions were smaller than I expected from the listing. I hope this gets improved soon.
+REV000878,CUST00478,2025-07-04,Marketplace Review,Bathroom Essentials,Shipping Delay,Negative,2,Yes,"The delivery for my bathroom essentials purchase took too long. As a at-risk customer, this stood out to me."
+REV000879,CUST00386,2025-09-28,Website Review,Bathroom Essentials,Customer Support Response,Negative,1,Yes,"The support team was polite, but the response time was slow. I would probably mention this in a future review."
+REV000880,CUST00467,2025-11-12,Marketplace Review,Living Room Decor,Product Quality,Negative,1,Yes,"The design is nice, but the quality of the living room decor item feels lower than expected. I would probably mention this in a future review."
+REV000881,CUST00407,2025-10-14,Marketplace Review,Kitchen Storage,Missing Parts,Negative,2,Yes,My kitchen storage item was missing parts needed for assembly. I bought it through the marketplace review channel.
+REV000882,CUST00376,2025-03-31,Website Review,Kitchen Storage,Product Quality,Negative,2,Yes,I expected better material quality from this kitchen storage item. This affected my overall experience with the brand.
+REV000883,CUST00055,2025-02-06,Marketplace Review,Cleaning Tools,Damaged on Arrival,Negative,1,No,My cleaning tools item arrived damaged. This affected my overall experience with the brand.
+REV000884,CUST00007,2025-08-08,Website Review,Cleaning Tools,Product Quality,Negative,3,Yes,The product does not feel durable enough for the price. I bought it through the website review channel.
+REV000885,CUST00366,2025-03-25,Website Review,Living Room Decor,Packaging Waste,Negative,1,Yes,The packaging did not match the eco-friendly promise. I would probably mention this in a future review.
+REV000886,CUST00186,2025-11-05,Website Review,Cleaning Tools,Product Quality,Negative,1,Yes,"The item looks good online, but in person it feels cheap. This affected my overall experience with the brand."
+REV000887,CUST00477,2025-12-28,Marketplace Review,Bathroom Essentials,Sizing/Dimensions Mismatch,Negative,2,No,The item dimensions were smaller than I expected from the listing. I would probably mention this in a future review.
+REV000888,CUST00495,2025-08-06,Marketplace Review,Living Room Decor,Shipping Delay,Negative,1,Yes,"My package for the living room decor items came several days late. As a repeat customer, this stood out to me."
+REV000889,CUST00251,2025-07-10,Website Review,Living Room Decor,Product Quality,Negative,2,Yes,"The item looks good online, but in person it feels cheap. This affected my overall experience with the brand."
+REV000890,CUST00292,2025-01-29,Website Review,Kitchen Storage,Shipping Delay,Negative,2,Yes,My kitchen storage order arrived much later than expected.
+REV000891,CUST00121,2025-02-12,Website Review,Living Room Decor,Shipping Delay,Negative,1,Yes,My living room decor order arrived much later than expected.
+REV000892,CUST00384,2025-01-10,Website Review,Living Room Decor,Packaging Waste,Negative,1,Yes,"For a sustainable brand, the packaging felt excessive."
+REV000893,CUST00147,2025-10-09,Website Review,Kitchen Storage,Shipping Delay,Negative,2,Yes,My package for the kitchen storage items came several days late. I hope this gets improved soon.
+REV000894,CUST00311,2025-02-19,Marketplace Review,Kitchen Storage,Customer Support Response,Negative,1,Yes,"The support team was polite, but the response time was slow. I would probably mention this in a future review."
+REV000895,CUST00440,2025-09-02,Marketplace Review,Kitchen Storage,Loved Sustainability,Positive,5,Yes,I bought this because I value the eco-friendly approach. I bought it through the marketplace review channel.
+REV000896,CUST00339,2025-01-21,Website Review,Kitchen Storage,Sizing/Dimensions Mismatch,Negative,2,Yes,The item dimensions were smaller than I expected from the listing. This affected my overall experience with the brand.
+REV000897,CUST00018,2025-10-01,Website Review,Cleaning Tools,Product Quality,Negative,3,Yes,"The item looks good online, but in person it feels cheap. I bought it through the website review channel."
+REV000898,CUST00019,2025-08-11,Website Review,Kitchen Storage,Loved Design,Positive,5,Yes,I love the look and design of this kitchen storage item. This affected my overall experience with the brand.
+REV000899,CUST00043,2025-05-06,Website Review,Kitchen Storage,Loved Sustainability,Positive,5,Yes,I appreciate the sustainable materials and mission behind the brand. I bought it through the website review channel.
+REV000900,CUST00377,2025-10-22,Website Review,Bedroom Decor,Product Quality,Negative,3,Yes,"The design is nice, but the quality of the bedroom decor item feels lower than expected. I would probably mention this in a future review."
+REV000901,CUST00027,2025-04-26,Website Review,Bedroom Decor,Shipping Delay,Negative,2,No,"I like the product, but shipping was delayed and I was not updated. As a repeat customer, this stood out to me."
+REV000902,CUST00147,2025-08-04,Website Review,Living Room Decor,Packaging Waste,Negative,3,No,I wish the packaging used less plastic. I bought it through the website review channel.
+REV000903,CUST00486,2025-01-10,Website Review,Bedroom Decor,Loved Sustainability,Positive,4,Yes,The sustainability aspect made me choose BrightNest.
+REV000904,CUST00353,2025-01-17,Website Review,Sustainable Accessories,Loved Design,Positive,4,Yes,The design feels modern and thoughtful. This affected my overall experience with the brand.
+REV000905,CUST00350,2025-06-23,Website Review,Living Room Decor,Packaging Waste,Negative,1,Yes,The packaging did not match the eco-friendly promise.
+REV000906,CUST00403,2025-08-06,Marketplace Review,Bedroom Decor,Website Usability,Negative,2,Yes,The product dimensions were not easy to locate on the product page. I would probably mention this in a future review.
+REV000907,CUST00290,2025-09-16,Marketplace Review,Bedroom Decor,Price Concern,Neutral,4,Yes,I expected a better value for what I paid.
+REV000908,CUST00163,2025-06-13,Marketplace Review,Kitchen Storage,Customer Support Response,Negative,2,Yes,"I contacted support but did not get a helpful answer quickly. As a new customer, this stood out to me."
+REV000909,CUST00438,2025-04-08,Website Review,Sustainable Accessories,Missing Parts,Negative,2,Yes,"The package did not include all components. As a repeat customer, this stood out to me."
+REV000910,CUST00148,2025-05-09,Marketplace Review,Living Room Decor,Website Usability,Negative,3,Yes,The website checkout experience was confusing. I bought it through the marketplace review channel.
+REV000911,CUST00288,2025-03-07,Marketplace Review,Sustainable Accessories,Product Quality,Negative,3,Yes,The product does not feel durable enough for the price. I bought it through the marketplace review channel.
+REV000912,CUST00221,2025-10-07,Marketplace Review,Cleaning Tools,Customer Support Response,Negative,1,Yes,"The support team was polite, but the response time was slow. This affected my overall experience with the brand."
+REV000913,CUST00253,2025-07-02,Marketplace Review,Living Room Decor,Shipping Delay,Negative,1,Yes,"I like the product, but shipping was delayed and I was not updated. I would probably mention this in a future review."
+REV000914,CUST00192,2025-01-13,Website Review,Cleaning Tools,Loved Sustainability,Positive,5,Yes,The sustainability aspect made me choose BrightNest. I hope this gets improved soon.
+REV000915,CUST00348,2025-11-05,Marketplace Review,Living Room Decor,Damaged on Arrival,Negative,1,Yes,I received my order with visible damage on the item. I bought it through the marketplace review channel.
+REV000916,CUST00006,2025-07-18,Website Review,Living Room Decor,Shipping Delay,Negative,2,Yes,My living room decor order arrived much later than expected. I bought it through the website review channel.
+REV000917,CUST00410,2025-08-15,Website Review,Cleaning Tools,Missing Parts,Negative,3,No,The package did not include all components. This affected my overall experience with the brand.
+REV000918,CUST00266,2025-04-07,Marketplace Review,Living Room Decor,Product Quality,Negative,3,Yes,"The item looks good online, but in person it feels cheap. I bought it through the marketplace review channel."
+REV000919,CUST00010,2025-04-13,Website Review,Bedroom Decor,Product Quality,Negative,2,Yes,"The item looks good online, but in person it feels cheap. I bought it through the website review channel."
+REV000920,CUST00142,2025-10-24,Website Review,Cleaning Tools,Missing Parts,Negative,1,Yes,"The product arrived incomplete. As a repeat customer, this stood out to me."
+REV000921,CUST00363,2025-09-26,Website Review,Kitchen Storage,Product Quality,Negative,3,Yes,The product does not feel durable enough for the price. I bought it through the website review channel.
+REV000922,CUST00259,2025-09-17,Marketplace Review,Living Room Decor,Loved Sustainability,Positive,5,Yes,The sustainability aspect made me choose BrightNest.
+REV000923,CUST00374,2025-05-18,Marketplace Review,Sustainable Accessories,Shipping Delay,Negative,2,Yes,My sustainable accessories order arrived much later than expected. I hope this gets improved soon.
+REV000924,CUST00168,2025-03-03,Marketplace Review,Cleaning Tools,Product Quality,Negative,1,Yes,The product does not feel durable enough for the price. I hope this gets improved soon.
+REV000925,CUST00056,2025-04-20,Marketplace Review,Kitchen Storage,Loved Design,Positive,5,Yes,"I love the look and design of this kitchen storage item. As a new customer, this stood out to me."
+REV000926,CUST00114,2025-11-29,Website Review,Bedroom Decor,Sizing/Dimensions Mismatch,Negative,1,No,The product did not match the size information I thought I saw online.
+REV000927,CUST00355,2025-02-28,Marketplace Review,Living Room Decor,Product Quality,Negative,2,Yes,"The item looks good online, but in person it feels cheap. I bought it through the marketplace review channel."
+REV000928,CUST00358,2025-07-09,Marketplace Review,Bathroom Essentials,Shipping Delay,Negative,1,Yes,My package for the bathroom essentials items came several days late. I hope this gets improved soon.
+REV000929,CUST00184,2025-04-15,Website Review,Sustainable Accessories,Damaged on Arrival,Negative,2,Yes,"The sustainable accessories product looked scratched right out of the box. As a repeat customer, this stood out to me."
+REV000930,CUST00407,2025-11-17,Marketplace Review,Sustainable Accessories,Damaged on Arrival,Negative,2,Yes,I received my order with visible damage on the item. I would probably mention this in a future review.
+REV000931,CUST00106,2025-08-24,Marketplace Review,Sustainable Accessories,Sizing/Dimensions Mismatch,Negative,3,No,"The storage item looked larger in the photos than in real life. As a new customer, this stood out to me."
+REV000932,CUST00188,2025-12-03,Website Review,Cleaning Tools,Sizing/Dimensions Mismatch,Negative,3,No,The storage item looked larger in the photos than in real life. I would probably mention this in a future review.
+REV000933,CUST00020,2025-04-21,Marketplace Review,Bedroom Decor,Sizing/Dimensions Mismatch,Negative,2,Yes,The product did not match the size information I thought I saw online. This affected my overall experience with the brand.
+REV000934,CUST00372,2025-03-27,Website Review,Kitchen Storage,Loved Sustainability,Positive,5,Yes,I bought this because I value the eco-friendly approach.
+REV000935,CUST00459,2025-01-02,Website Review,Bedroom Decor,Damaged on Arrival,Negative,1,Yes,My bedroom decor item arrived damaged. I hope this gets improved soon.
+REV000936,CUST00182,2025-01-18,Marketplace Review,Bedroom Decor,Website Usability,Negative,3,Yes,I had trouble navigating the site while shopping for bedroom decor. I hope this gets improved soon.
+REV000937,CUST00298,2025-07-31,Marketplace Review,Living Room Decor,Loved Design,Positive,5,No,I am very happy with how this product looks in my space.
+REV000938,CUST00491,2025-01-20,Website Review,Bedroom Decor,Missing Parts,Negative,3,No,The package did not include all components. I would probably mention this in a future review.
+REV000939,CUST00310,2025-10-31,Website Review,Living Room Decor,Wrong Item Received,Negative,2,Yes,The product delivered did not match what I purchased. This affected my overall experience with the brand.
+REV000940,CUST00222,2025-04-29,Website Review,Sustainable Accessories,Shipping Delay,Negative,2,Yes,My package for the sustainable accessories items came several days late. I bought it through the website review channel.
+REV000941,CUST00289,2025-12-28,Website Review,Bedroom Decor,Loved Sustainability,Positive,5,No,The sustainability aspect made me choose BrightNest. This affected my overall experience with the brand.
+REV000942,CUST00491,2025-06-30,Website Review,Living Room Decor,Product Quality,Negative,1,No,"The item looks good online, but in person it feels cheap. As a repeat customer, this stood out to me."
+REV000943,CUST00122,2025-02-04,Marketplace Review,Sustainable Accessories,Damaged on Arrival,Negative,2,Yes,The sustainable accessories product looked scratched right out of the box.
+REV000944,CUST00246,2025-03-20,Marketplace Review,Cleaning Tools,Wrong Item Received,Negative,2,Yes,I received the wrong item in my order. I would probably mention this in a future review.
+REV000945,CUST00097,2025-03-12,Marketplace Review,Bathroom Essentials,Missing Parts,Negative,2,Yes,"The package did not include all components. As a new customer, this stood out to me."
+REV000946,CUST00462,2025-06-15,Website Review,Bathroom Essentials,Missing Parts,Negative,1,Yes,The product arrived incomplete. I bought it through the website review channel.
+REV000947,CUST00451,2025-03-27,Marketplace Review,Kitchen Storage,Missing Parts,Negative,3,Yes,I could not fully use the item because pieces were missing. This affected my overall experience with the brand.
+REV000948,CUST00063,2025-02-01,Website Review,Living Room Decor,Website Usability,Negative,3,Yes,The website checkout experience was confusing. I hope this gets improved soon.
+REV000949,CUST00357,2025-04-04,Marketplace Review,Cleaning Tools,Customer Support Response,Negative,2,Yes,It took multiple messages before my issue was addressed. This affected my overall experience with the brand.
+REV000950,CUST00475,2025-09-25,Website Review,Living Room Decor,Product Quality,Negative,1,No,"The design is nice, but the quality of the living room decor item feels lower than expected."
+REV000951,CUST00173,2025-08-02,Website Review,Sustainable Accessories,Missing Parts,Negative,1,Yes,My sustainable accessories item was missing parts needed for assembly. This affected my overall experience with the brand.
+REV000952,CUST00141,2025-02-22,Website Review,Bedroom Decor,Loved Sustainability,Positive,5,Yes,I like that the product feels aligned with environmentally conscious values.
+REV000953,CUST00338,2025-08-03,Website Review,Sustainable Accessories,Damaged on Arrival,Negative,2,Yes,"The sustainable accessories product looked scratched right out of the box. As a loyal customer, this stood out to me."
+REV000954,CUST00288,2025-04-15,Website Review,Bedroom Decor,Customer Support Response,Negative,2,Yes,"The support team was polite, but the response time was slow. As a loyal customer, this stood out to me."
+REV000955,CUST00217,2025-06-26,Marketplace Review,Kitchen Storage,Packaging Waste,Negative,3,Yes,"For a sustainable brand, the packaging felt excessive. As a new customer, this stood out to me."
+REV000956,CUST00431,2025-05-11,Marketplace Review,Living Room Decor,Loved Sustainability,Positive,5,Yes,I bought this because I value the eco-friendly approach. This affected my overall experience with the brand.
+REV000957,CUST00238,2025-05-12,Marketplace Review,Kitchen Storage,Loved Sustainability,Positive,5,Yes,I appreciate the sustainable materials and mission behind the brand. I hope this gets improved soon.
+REV000958,CUST00181,2025-02-20,Website Review,Kitchen Storage,Wrong Item Received,Negative,1,Yes,The product delivered did not match what I purchased. I hope this gets improved soon.
+REV000959,CUST00300,2025-02-06,Marketplace Review,Kitchen Storage,Loved Sustainability,Positive,4,Yes,I appreciate the sustainable materials and mission behind the brand. I bought it through the marketplace review channel.
+REV000960,CUST00217,2025-05-28,Marketplace Review,Bedroom Decor,Shipping Delay,Negative,2,No,My bedroom decor order arrived much later than expected.
+REV000961,CUST00185,2025-09-16,Website Review,Kitchen Storage,Customer Support Response,Negative,2,Yes,Customer support took too long to respond. I would probably mention this in a future review.
+REV000962,CUST00448,2025-12-14,Marketplace Review,Bedroom Decor,Shipping Delay,Negative,1,Yes,The delivery for my bedroom decor purchase took too long. I hope this gets improved soon.
+REV000963,CUST00205,2025-10-27,Website Review,Bathroom Essentials,Shipping Delay,Negative,2,Yes,My bathroom essentials order arrived much later than expected. This affected my overall experience with the brand.
+REV000964,CUST00324,2025-08-09,Marketplace Review,Kitchen Storage,Price Concern,Negative,3,Yes,"I like the concept, but the price feels a little high. I bought it through the marketplace review channel."
+REV000965,CUST00127,2025-09-22,Marketplace Review,Bedroom Decor,Sizing/Dimensions Mismatch,Negative,2,Yes,The product did not match the size information I thought I saw online. I hope this gets improved soon.
+REV000966,CUST00031,2025-12-24,Website Review,Kitchen Storage,Shipping Delay,Negative,3,Yes,The delivery for my kitchen storage purchase took too long.
+REV000967,CUST00196,2025-01-27,Website Review,Kitchen Storage,Shipping Delay,Negative,2,Yes,My kitchen storage order arrived much later than expected. I would probably mention this in a future review.
+REV000968,CUST00472,2025-06-28,Website Review,Bathroom Essentials,Product Quality,Negative,3,Yes,"The item looks good online, but in person it feels cheap. I hope this gets improved soon."
+REV000969,CUST00215,2025-09-15,Marketplace Review,Bedroom Decor,Price Concern,Negative,2,Yes,"The product is nice, though I am not sure it is worth the price. I would probably mention this in a future review."
+REV000970,CUST00031,2025-10-20,Website Review,Bathroom Essentials,Customer Support Response,Negative,1,Yes,"Customer support took too long to respond. As a new customer, this stood out to me."
+REV000971,CUST00272,2025-11-21,Website Review,Cleaning Tools,Customer Support Response,Negative,1,Yes,Customer support took too long to respond.
+REV000972,CUST00397,2025-07-10,Website Review,Bedroom Decor,Damaged on Arrival,Negative,2,Yes,I received my order with visible damage on the item.
+REV000973,CUST00050,2025-11-05,Marketplace Review,Bathroom Essentials,Wrong Item Received,Negative,3,No,My order included a different item than the one shown online.
+REV000974,CUST00200,2025-03-09,Website Review,Living Room Decor,Packaging Waste,Negative,1,Yes,"The item was fine, but there was too much packaging waste. I would probably mention this in a future review."
+REV000975,CUST00272,2025-12-09,Website Review,Bedroom Decor,Customer Support Response,Negative,1,Yes,It took multiple messages before my issue was addressed. This affected my overall experience with the brand.
+REV000976,CUST00461,2025-09-15,Website Review,Cleaning Tools,Product Quality,Negative,1,Yes,I expected better material quality from this cleaning tools item. I hope this gets improved soon.
+REV000977,CUST00035,2025-08-25,Website Review,Living Room Decor,Shipping Delay,Negative,1,Yes,"I like the product, but shipping was delayed and I was not updated. This affected my overall experience with the brand."
+REV000978,CUST00319,2025-06-03,Website Review,Living Room Decor,Damaged on Arrival,Negative,1,Yes,"I received my order with visible damage on the item. As a repeat customer, this stood out to me."
+REV000979,CUST00048,2025-08-21,Website Review,Living Room Decor,Loved Sustainability,Positive,4,Yes,I like that the product feels aligned with environmentally conscious values. This affected my overall experience with the brand.
+REV000980,CUST00056,2025-04-09,Website Review,Living Room Decor,Packaging Waste,Negative,1,Yes,"For a sustainable brand, the packaging felt excessive."
+REV000981,CUST00352,2025-12-28,Website Review,Bedroom Decor,Website Usability,Negative,3,Yes,"It was hard to find product details on the website. As a repeat customer, this stood out to me."
+REV000982,CUST00003,2025-07-30,Marketplace Review,Bathroom Essentials,Packaging Waste,Negative,3,Yes,"The item was fine, but there was too much packaging waste."
+REV000983,CUST00025,2025-07-19,Website Review,Bedroom Decor,Website Usability,Negative,3,Yes,"The product dimensions were not easy to locate on the product page. As a at-risk customer, this stood out to me."
+REV000984,CUST00443,2025-01-23,Marketplace Review,Living Room Decor,Packaging Waste,Negative,2,Yes,"The item was fine, but there was too much packaging waste. This affected my overall experience with the brand."
+REV000985,CUST00189,2025-12-02,Website Review,Sustainable Accessories,Product Quality,Negative,1,Yes,"The design is nice, but the quality of the sustainable accessories item feels lower than expected. I hope this gets improved soon."
+REV000986,CUST00266,2025-12-09,Website Review,Living Room Decor,Product Quality,Negative,1,Yes,I expected better material quality from this living room decor item.
+REV000987,CUST00346,2025-12-18,Website Review,Sustainable Accessories,Website Usability,Neutral,2,Yes,It was hard to find product details on the website. This affected my overall experience with the brand.
+REV000988,CUST00483,2025-08-04,Website Review,Living Room Decor,Customer Support Response,Negative,3,Yes,"It took multiple messages before my issue was addressed. As a repeat customer, this stood out to me."
+REV000989,CUST00346,2025-02-25,Website Review,Kitchen Storage,Missing Parts,Negative,2,Yes,My kitchen storage item was missing parts needed for assembly. I would probably mention this in a future review.
+REV000990,CUST00397,2025-02-07,Website Review,Bedroom Decor,Price Concern,Negative,2,Yes,"The product is nice, though I am not sure it is worth the price. I bought it through the website review channel."
+REV000991,CUST00466,2025-12-07,Marketplace Review,Kitchen Storage,Product Quality,Negative,1,Yes,I expected better material quality from this kitchen storage item. I would probably mention this in a future review.
+REV000992,CUST00037,2025-01-14,Website Review,Bedroom Decor,Product Quality,Negative,1,Yes,"The design is nice, but the quality of the bedroom decor item feels lower than expected."
+REV000993,CUST00358,2025-07-07,Marketplace Review,Living Room Decor,Website Usability,Negative,2,Yes,It was hard to find product details on the website. This affected my overall experience with the brand.
+REV000994,CUST00475,2025-08-22,Marketplace Review,Bedroom Decor,Product Quality,Negative,2,Yes,"The design is nice, but the quality of the bedroom decor item feels lower than expected. I bought it through the marketplace review channel."
+REV000995,CUST00086,2025-03-06,Website Review,Living Room Decor,Damaged on Arrival,Negative,2,Yes,I received my order with visible damage on the item. I would probably mention this in a future review.
+REV000996,CUST00473,2025-11-10,Website Review,Bathroom Essentials,Sizing/Dimensions Mismatch,Negative,2,Yes,The product did not match the size information I thought I saw online.
+REV000997,CUST00015,2025-11-25,Marketplace Review,Bathroom Essentials,Loved Sustainability,Positive,5,Yes,I like that the product feels aligned with environmentally conscious values. I hope this gets improved soon.
+REV000998,CUST00139,2025-09-21,Marketplace Review,Living Room Decor,Damaged on Arrival,Negative,2,Yes,The living room decor product looked scratched right out of the box. This affected my overall experience with the brand.
+REV000999,CUST00390,2025-12-18,Website Review,Kitchen Storage,Product Quality,Negative,1,Yes,The product does not feel durable enough for the price. I would probably mention this in a future review.
+REV001000,CUST00099,2025-10-08,Website Review,Bedroom Decor,Damaged on Arrival,Negative,2,Yes,The product was broken when I opened the package. This affected my overall experience with the brand.
